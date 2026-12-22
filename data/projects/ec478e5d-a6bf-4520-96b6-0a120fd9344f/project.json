@@ -1,0 +1,812 @@
+{
+  "schemaVersion": 1,
+  "id": "ec478e5d-a6bf-4520-96b6-0a120fd9344f",
+  "name": "Untitled project - Nov 23, 2026",
+  "createdAt": "2026-11-23T05:21:42.672Z",
+  "updatedAt": "2026-11-23T05:21:42.672Z",
+  "sourceVideo": {
+    "filename": "ec478e5d-a6bf-4520-96b6-0a120fd9344f.mp4",
+    "path": "",
+    "size": 0,
+    "duration": 52.88,
+    "width": 1920,
+    "height": 1080,
+    "rotation": 0,
+    "fps": 24
+  },
+  "language": "hi",
+  "transcription": {
+    "status": "completed",
+    "metadata": {
+      "source_audio": "D:\\Documents\\ALL Tools\\CaptionLab\\data\\temp\\ec478e5d-a6bf-4520-96b6-0a120fd9344f.wav",
+      "duration": 52.88,
+      "language": "hi",
+      "detected_language": "hi",
+      "language_probability": 1,
+      "model": "large-v3-turbo",
+      "device": "cpu",
+      "compute_type": "int8",
+      "elapsed_seconds": 34.99,
+      "total_words": 124,
+      "total_segments": 6
+    }
+  },
+  "words": [
+    {
+      "word": "एगेट",
+      "start": 0.27,
+      "end": 1.03,
+      "probability": 0.853
+    },
+    {
+      "word": "जिसे",
+      "start": 1.03,
+      "end": 1.51,
+      "probability": 0.966
+    },
+    {
+      "word": "हम",
+      "start": 1.51,
+      "end": 1.61,
+      "probability": 0.999
+    },
+    {
+      "word": "हकीक",
+      "start": 1.61,
+      "end": 1.99,
+      "probability": 0.959
+    },
+    {
+      "word": "भी",
+      "start": 1.99,
+      "end": 2.13,
+      "probability": 0.994
+    },
+    {
+      "word": "कहते",
+      "start": 2.13,
+      "end": 2.47,
+      "probability": 0.996
+    },
+    {
+      "word": "हैं",
+      "start": 2.47,
+      "end": 2.71,
+      "probability": 0.993
+    },
+    {
+      "word": "एक",
+      "start": 2.71,
+      "end": 3.29,
+      "probability": 0.917
+    },
+    {
+      "word": "बहुत",
+      "start": 3.29,
+      "end": 3.73,
+      "probability": 0.997
+    },
+    {
+      "word": "ही",
+      "start": 3.73,
+      "end": 3.91,
+      "probability": 0.995
+    },
+    {
+      "word": "powerful",
+      "start": 3.91,
+      "end": 4.27,
+      "probability": 0.811
+    },
+    {
+      "word": "gemstone",
+      "start": 4.27,
+      "end": 4.91,
+      "probability": 0.931
+    },
+    {
+      "word": "है",
+      "start": 4.91,
+      "end": 5.19,
+      "probability": 0.999
+    },
+    {
+      "word": "जिसके",
+      "start": 5.19,
+      "end": 6.33,
+      "probability": 0.978
+    },
+    {
+      "word": "बारे",
+      "start": 6.33,
+      "end": 6.61,
+      "probability": 0.999
+    },
+    {
+      "word": "में",
+      "start": 6.61,
+      "end": 6.75,
+      "probability": 0.999
+    },
+    {
+      "word": "बहुत",
+      "start": 6.75,
+      "end": 7.13,
+      "probability": 0.999
+    },
+    {
+      "word": "कम",
+      "start": 7.13,
+      "end": 7.35,
+      "probability": 0.997
+    },
+    {
+      "word": "लोग",
+      "start": 7.35,
+      "end": 7.55,
+      "probability": 0.996
+    },
+    {
+      "word": "जानते",
+      "start": 7.55,
+      "end": 7.97,
+      "probability": 0.998
+    },
+    {
+      "word": "हैं",
+      "start": 7.97,
+      "end": 8.25,
+      "probability": 0.977
+    },
+    {
+      "word": "अगर",
+      "start": 8.25,
+      "end": 8.81,
+      "probability": 0.962
+    },
+    {
+      "word": "आपकी",
+      "start": 8.81,
+      "end": 9.11,
+      "probability": 0.997
+    },
+    {
+      "word": "कुंडली",
+      "start": 9.11,
+      "end": 9.49,
+      "probability": 0.961
+    },
+    {
+      "word": "में",
+      "start": 9.49,
+      "end": 9.91,
+      "probability": 0.999
+    },
+    {
+      "word": "बुध",
+      "start": 9.91,
+      "end": 10.25,
+      "probability": 0.89
+    },
+    {
+      "word": "यानी",
+      "start": 10.25,
+      "end": 10.71,
+      "probability": 0.883
+    },
+    {
+      "word": "mercury",
+      "start": 10.71,
+      "end": 10.97,
+      "probability": 0.92
+    },
+    {
+      "word": "कमजोर",
+      "start": 10.97,
+      "end": 12.03,
+      "probability": 0.98
+    },
+    {
+      "word": "है",
+      "start": 12.03,
+      "end": 12.23,
+      "probability": 1
+    },
+    {
+      "word": "तो",
+      "start": 12.23,
+      "end": 12.93,
+      "probability": 0.995
+    },
+    {
+      "word": "आपको",
+      "start": 12.93,
+      "end": 13.35,
+      "probability": 1
+    },
+    {
+      "word": "mental",
+      "start": 13.35,
+      "end": 13.67,
+      "probability": 0.997
+    },
+    {
+      "word": "confusion,",
+      "start": 13.67,
+      "end": 14.21,
+      "probability": 0.999
+    },
+    {
+      "word": "poor",
+      "start": 14.83,
+      "end": 15.09,
+      "probability": 0.985
+    },
+    {
+      "word": "focus",
+      "start": 15.09,
+      "end": 15.53,
+      "probability": 1
+    },
+    {
+      "word": "या",
+      "start": 15.53,
+      "end": 16.29,
+      "probability": 0.995
+    },
+    {
+      "word": "गलत",
+      "start": 16.29,
+      "end": 16.67,
+      "probability": 0.996
+    },
+    {
+      "word": "decisions",
+      "start": 16.67,
+      "end": 17.07,
+      "probability": 0.983
+    },
+    {
+      "word": "लेने",
+      "start": 17.07,
+      "end": 17.59,
+      "probability": 0.999
+    },
+    {
+      "word": "जैसी",
+      "start": 17.59,
+      "end": 17.97,
+      "probability": 0.997
+    },
+    {
+      "word": "problems",
+      "start": 17.97,
+      "end": 18.27,
+      "probability": 0.951
+    },
+    {
+      "word": "का",
+      "start": 18.27,
+      "end": 18.57,
+      "probability": 0.999
+    },
+    {
+      "word": "सामना",
+      "start": 18.57,
+      "end": 18.95,
+      "probability": 0.998
+    },
+    {
+      "word": "करना",
+      "start": 18.95,
+      "end": 19.25,
+      "probability": 0.996
+    },
+    {
+      "word": "पड़",
+      "start": 19.25,
+      "end": 19.43,
+      "probability": 0.973
+    },
+    {
+      "word": "सकता",
+      "start": 19.43,
+      "end": 19.77,
+      "probability": 0.999
+    },
+    {
+      "word": "है",
+      "start": 19.77,
+      "end": 19.93,
+      "probability": 1
+    },
+    {
+      "word": "मिथुन",
+      "start": 20.41,
+      "end": 21.61,
+      "probability": 0.918
+    },
+    {
+      "word": "और",
+      "start": 21.61,
+      "end": 21.75,
+      "probability": 0.999
+    },
+    {
+      "word": "कन्या",
+      "start": 21.75,
+      "end": 22.15,
+      "probability": 0.964
+    },
+    {
+      "word": "राशी",
+      "start": 22.15,
+      "end": 22.45,
+      "probability": 0.944
+    },
+    {
+      "word": "वालों",
+      "start": 22.45,
+      "end": 22.69,
+      "probability": 0.995
+    },
+    {
+      "word": "के",
+      "start": 22.69,
+      "end": 22.87,
+      "probability": 0.998
+    },
+    {
+      "word": "लिए",
+      "start": 22.87,
+      "end": 23.09,
+      "probability": 0.999
+    },
+    {
+      "word": "ये",
+      "start": 23.09,
+      "end": 24.01,
+      "probability": 0.982
+    },
+    {
+      "word": "विशेश",
+      "start": 24.01,
+      "end": 24.47,
+      "probability": 0.966
+    },
+    {
+      "word": "रूप",
+      "start": 24.47,
+      "end": 24.71,
+      "probability": 0.995
+    },
+    {
+      "word": "से",
+      "start": 24.71,
+      "end": 24.89,
+      "probability": 0.994
+    },
+    {
+      "word": "फायदेमंद",
+      "start": 24.89,
+      "end": 25.45,
+      "probability": 0.873
+    },
+    {
+      "word": "माना",
+      "start": 25.45,
+      "end": 25.73,
+      "probability": 0.997
+    },
+    {
+      "word": "जाता",
+      "start": 25.73,
+      "end": 26.05,
+      "probability": 0.999
+    },
+    {
+      "word": "है",
+      "start": 26.05,
+      "end": 26.25,
+      "probability": 0.999
+    },
+    {
+      "word": "एगेट",
+      "start": 26.54,
+      "end": 27.58,
+      "probability": 0.826
+    },
+    {
+      "word": "concentration",
+      "start": 27.58,
+      "end": 28.08,
+      "probability": 0.018
+    },
+    {
+      "word": "बढ़ाने,",
+      "start": 28.08,
+      "end": 28.76,
+      "probability": 0.995
+    },
+    {
+      "word": "emotional",
+      "start": 29,
+      "end": 29.42,
+      "probability": 0.988
+    },
+    {
+      "word": "balance",
+      "start": 29.42,
+      "end": 29.92,
+      "probability": 0.997
+    },
+    {
+      "word": "बनाये",
+      "start": 29.92,
+      "end": 30.36,
+      "probability": 0.886
+    },
+    {
+      "word": "रखने",
+      "start": 30.36,
+      "end": 30.7,
+      "probability": 0.994
+    },
+    {
+      "word": "और",
+      "start": 30.7,
+      "end": 31.2,
+      "probability": 0.996
+    },
+    {
+      "word": "negative",
+      "start": 31.2,
+      "end": 31.5,
+      "probability": 0.98
+    },
+    {
+      "word": "energy",
+      "start": 31.5,
+      "end": 31.92,
+      "probability": 0.991
+    },
+    {
+      "word": "से",
+      "start": 31.92,
+      "end": 32.2,
+      "probability": 0.999
+    },
+    {
+      "word": "सुरक्षा",
+      "start": 32.2,
+      "end": 32.64,
+      "probability": 0.995
+    },
+    {
+      "word": "देने",
+      "start": 32.64,
+      "end": 32.92,
+      "probability": 0.999
+    },
+    {
+      "word": "में",
+      "start": 32.92,
+      "end": 33.06,
+      "probability": 0.999
+    },
+    {
+      "word": "मदद",
+      "start": 33.06,
+      "end": 33.36,
+      "probability": 0.993
+    },
+    {
+      "word": "करता",
+      "start": 33.36,
+      "end": 33.74,
+      "probability": 0.999
+    },
+    {
+      "word": "है",
+      "start": 33.74,
+      "end": 33.88,
+      "probability": 0.999
+    },
+    {
+      "word": "सही",
+      "start": 33.88,
+      "end": 34.94,
+      "probability": 0.978
+    },
+    {
+      "word": "विधी",
+      "start": 34.94,
+      "end": 35.28,
+      "probability": 0.988
+    },
+    {
+      "word": "और",
+      "start": 35.28,
+      "end": 35.54,
+      "probability": 0.999
+    },
+    {
+      "word": "सही",
+      "start": 35.54,
+      "end": 35.86,
+      "probability": 1
+    },
+    {
+      "word": "रत्ती",
+      "start": 35.86,
+      "end": 36.16,
+      "probability": 0.958
+    },
+    {
+      "word": "के",
+      "start": 36.16,
+      "end": 36.32,
+      "probability": 0.999
+    },
+    {
+      "word": "साथ",
+      "start": 36.32,
+      "end": 36.52,
+      "probability": 0.997
+    },
+    {
+      "word": "पहना",
+      "start": 36.52,
+      "end": 36.88,
+      "probability": 0.996
+    },
+    {
+      "word": "जाए",
+      "start": 36.88,
+      "end": 37.1,
+      "probability": 0.965
+    },
+    {
+      "word": "तो",
+      "start": 37.1,
+      "end": 37.98,
+      "probability": 0.95
+    },
+    {
+      "word": "ये",
+      "start": 37.98,
+      "end": 38.26,
+      "probability": 0.976
+    },
+    {
+      "word": "आपकी",
+      "start": 38.26,
+      "end": 38.72,
+      "probability": 0.998
+    },
+    {
+      "word": "decision",
+      "start": 38.72,
+      "end": 39.06,
+      "probability": 0.837
+    },
+    {
+      "word": "making",
+      "start": 39.06,
+      "end": 39.46,
+      "probability": 0.969
+    },
+    {
+      "word": "और",
+      "start": 39.46,
+      "end": 40.24,
+      "probability": 0.998
+    },
+    {
+      "word": "communication",
+      "start": 40.24,
+      "end": 40.56,
+      "probability": 0.978
+    },
+    {
+      "word": "को",
+      "start": 40.56,
+      "end": 41.06,
+      "probability": 0.998
+    },
+    {
+      "word": "भी",
+      "start": 41.06,
+      "end": 41.22,
+      "probability": 0.996
+    },
+    {
+      "word": "मजबूत",
+      "start": 41.22,
+      "end": 41.64,
+      "probability": 0.977
+    },
+    {
+      "word": "बना",
+      "start": 41.64,
+      "end": 41.92,
+      "probability": 0.997
+    },
+    {
+      "word": "सकता",
+      "start": 41.92,
+      "end": 42.24,
+      "probability": 0.999
+    },
+    {
+      "word": "है",
+      "start": 42.24,
+      "end": 42.59,
+      "probability": 0.999
+    },
+    {
+      "word": "Anytime",
+      "start": 43.04,
+      "end": 43.48,
+      "probability": 0.786
+    },
+    {
+      "word": "Astro",
+      "start": 43.48,
+      "end": 44.06,
+      "probability": 0.709
+    },
+    {
+      "word": "पर",
+      "start": 44.06,
+      "end": 44.4,
+      "probability": 0.995
+    },
+    {
+      "word": "certified",
+      "start": 44.4,
+      "end": 44.82,
+      "probability": 0.89
+    },
+    {
+      "word": "natural",
+      "start": 44.82,
+      "end": 45.5,
+      "probability": 0.985
+    },
+    {
+      "word": "agate",
+      "start": 45.5,
+      "end": 46.1,
+      "probability": 0.982
+    },
+    {
+      "word": "उपलब्ध",
+      "start": 46.1,
+      "end": 46.62,
+      "probability": 0.984
+    },
+    {
+      "word": "है",
+      "start": 46.62,
+      "end": 46.82,
+      "probability": 0.998
+    },
+    {
+      "word": "और",
+      "start": 46.82,
+      "end": 47.26,
+      "probability": 0.998
+    },
+    {
+      "word": "अपनी",
+      "start": 47.26,
+      "end": 47.54,
+      "probability": 0.999
+    },
+    {
+      "word": "कुंडली",
+      "start": 47.54,
+      "end": 47.92,
+      "probability": 0.964
+    },
+    {
+      "word": "के",
+      "start": 47.92,
+      "end": 48.08,
+      "probability": 0.998
+    },
+    {
+      "word": "अनुसार",
+      "start": 48.08,
+      "end": 48.54,
+      "probability": 0.994
+    },
+    {
+      "word": "सही",
+      "start": 48.54,
+      "end": 49.22,
+      "probability": 0.998
+    },
+    {
+      "word": "रत्ती",
+      "start": 49.22,
+      "end": 49.56,
+      "probability": 0.999
+    },
+    {
+      "word": "जानने",
+      "start": 49.56,
+      "end": 49.94,
+      "probability": 0.999
+    },
+    {
+      "word": "के",
+      "start": 49.94,
+      "end": 50.1,
+      "probability": 0.999
+    },
+    {
+      "word": "लिए",
+      "start": 50.1,
+      "end": 50.3,
+      "probability": 0.998
+    },
+    {
+      "word": "हमसे",
+      "start": 50.3,
+      "end": 51.4,
+      "probability": 0.939
+    },
+    {
+      "word": "जरूर",
+      "start": 51.4,
+      "end": 51.7,
+      "probability": 0.994
+    },
+    {
+      "word": "संपर्ख",
+      "start": 51.7,
+      "end": 52.14,
+      "probability": 0.895
+    },
+    {
+      "word": "करें",
+      "start": 52.14,
+      "end": 52.42,
+      "probability": 0.997
+    }
+  ],
+  "captions": [],
+  "grouping": {
+    "maxWords": 3,
+    "breakSentence": true,
+    "breakPause": 0.5
+  },
+  "scriptMode": "devanagari",
+  "englishInLatin": true,
+  "captionStyle": {
+    "preset": "bold-yellow",
+    "fontFamily": "Noto Sans Devanagari",
+    "fontSizePercent": 5.5,
+    "textAlign": "center",
+    "position": "bottom",
+    "verticalOffset": 0,
+    "textColor": "#facc15",
+    "highlightColor": "#ffffff",
+    "hasStroke": true,
+    "strokeColor": "#000000",
+    "strokeWidth": 3,
+    "backgroundBox": false,
+    "backgroundColor": "#000000",
+    "backgroundOpacity": 0.7,
+    "backgroundPadding": 12,
+    "borderRadius": 8,
+    "lineSpacing": 1.35,
+    "uppercase": false,
+    "animation": "none",
+    "animationSpeed": "normal",
+    "scriptMode": "devanagari"
+  },
+  "exportHistory": []
+}

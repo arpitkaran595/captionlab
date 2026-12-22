@@ -1,0 +1,1537 @@
+{
+  "schemaVersion": 1,
+  "id": "2cdcf305-d9e2-4f12-8895-f436e36730fd",
+  "name": "Citrine - B",
+  "createdAt": "2026-11-23T05:21:42.324Z",
+  "updatedAt": "2026-11-23T05:21:42.324Z",
+  "sourceVideo": {
+    "filename": "2cdcf305-d9e2-4f12-8895-f436e36730fd.mp4",
+    "path": "source.mp4",
+    "size": 99400405,
+    "duration": 50.08,
+    "width": 1080,
+    "height": 1920,
+    "rotation": 0,
+    "fps": 24
+  },
+  "language": "hi",
+  "transcription": {
+    "status": "completed",
+    "metadata": {
+      "source_audio": "D:\\Documents\\ALL Tools\\CaptionLab\\data\\temp\\2cdcf305-d9e2-4f12-8895-f436e36730fd.wav",
+      "duration": 50.08,
+      "language": "hi",
+      "detected_language": "hi",
+      "language_probability": 1,
+      "model": "large-v3-turbo",
+      "device": "cuda",
+      "compute_type": "int8_float16",
+      "model_device_display": "turbo on GPU",
+      "device_reason": "VRAM sufficient (1.7 GB free)",
+      "elapsed_seconds": 99.74,
+      "timing_breakdown": {
+        "model_load": 4.86,
+        "vad": 0.22,
+        "transcription": 94.66,
+        "gap_recovery": 0,
+        "sanitize": 0,
+        "total": 99.74
+      },
+      "gap_recovery_status": "Skipped (no gaps > 2.0s)",
+      "total_words": 160,
+      "total_segments": 10,
+      "potential_gaps": [],
+      "recovered_gaps_count": 0,
+      "sanitized_ufffd_count": 0,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "rotation": 0,
+      "video": {
+        "rawWidth": 1080,
+        "rawHeight": 1920,
+        "rotation": 0,
+        "sar": 1,
+        "sampleAspectRatio": "1:1",
+        "fps": 24,
+        "effectiveWidth": 1080,
+        "effectiveHeight": 1920,
+        "isPortrait": true,
+        "aspectRatio": 0.563
+      }
+    }
+  },
+  "words": [
+    {
+      "word": "बिजनेस",
+      "start": 0.3,
+      "end": 1,
+      "probability": 0.887
+    },
+    {
+      "word": "चल",
+      "start": 1,
+      "end": 1.22,
+      "probability": 0.998
+    },
+    {
+      "word": "तो",
+      "start": 1.22,
+      "end": 1.36,
+      "probability": 0.972
+    },
+    {
+      "word": "रहा",
+      "start": 1.36,
+      "end": 1.6,
+      "probability": 0.997
+    },
+    {
+      "word": "था,",
+      "start": 1.6,
+      "end": 1.78,
+      "probability": 0.999
+    },
+    {
+      "word": "बट,",
+      "start": 1.9,
+      "end": 2.28,
+      "probability": 0.943
+    },
+    {
+      "word": "प्रॉफिट",
+      "start": 2.38,
+      "end": 2.66,
+      "probability": 0.954
+    },
+    {
+      "word": "के",
+      "start": 2.66,
+      "end": 2.78,
+      "probability": 0.995
+    },
+    {
+      "word": "नाम",
+      "start": 2.78,
+      "end": 2.94,
+      "probability": 0.992
+    },
+    {
+      "word": "पे",
+      "start": 2.94,
+      "end": 3.06,
+      "probability": 0.956
+    },
+    {
+      "word": "कुछ",
+      "start": 3.06,
+      "end": 3.22,
+      "probability": 0.99
+    },
+    {
+      "word": "खास",
+      "start": 3.22,
+      "end": 3.54,
+      "probability": 0.993
+    },
+    {
+      "word": "नहीं",
+      "start": 3.54,
+      "end": 3.74,
+      "probability": 0.998
+    },
+    {
+      "word": "हो",
+      "start": 3.74,
+      "end": 3.86,
+      "probability": 0.996
+    },
+    {
+      "word": "रहा",
+      "start": 3.86,
+      "end": 4,
+      "probability": 0.992
+    },
+    {
+      "word": "था,",
+      "start": 4,
+      "end": 4.18,
+      "probability": 0.999
+    },
+    {
+      "word": "और",
+      "start": 4.32,
+      "end": 4.94,
+      "probability": 0.996
+    },
+    {
+      "word": "हर",
+      "start": 4.94,
+      "end": 5.18,
+      "probability": 0.996
+    },
+    {
+      "word": "महीने",
+      "start": 5.18,
+      "end": 5.5,
+      "probability": 0.964
+    },
+    {
+      "word": "बस",
+      "start": 5.5,
+      "end": 5.7,
+      "probability": 0.986
+    },
+    {
+      "word": "expenses",
+      "start": 5.7,
+      "end": 6.06,
+      "probability": 0.852
+    },
+    {
+      "word": "निकालके",
+      "start": 6.06,
+      "end": 6.7,
+      "probability": 0.944
+    },
+    {
+      "word": "बराबर",
+      "start": 6.7,
+      "end": 7.12,
+      "probability": 0.991
+    },
+    {
+      "word": "रह",
+      "start": 7.12,
+      "end": 7.28,
+      "probability": 0.998
+    },
+    {
+      "word": "जाता",
+      "start": 7.28,
+      "end": 7.56,
+      "probability": 0.994
+    },
+    {
+      "word": "था,",
+      "start": 7.56,
+      "end": 7.76,
+      "probability": 0.999
+    },
+    {
+      "word": "एक",
+      "start": 8.32,
+      "end": 8.7,
+      "probability": 0.996
+    },
+    {
+      "word": "सुबह",
+      "start": 8.7,
+      "end": 8.9,
+      "probability": 0.866
+    },
+    {
+      "word": "मेरी",
+      "start": 8.9,
+      "end": 9.26,
+      "probability": 0.981
+    },
+    {
+      "word": "वाइफ",
+      "start": 9.26,
+      "end": 9.54,
+      "probability": 0.869
+    },
+    {
+      "word": "ने",
+      "start": 9.54,
+      "end": 9.78,
+      "probability": 0.996
+    },
+    {
+      "word": "चुपचाप,",
+      "start": 9.78,
+      "end": 10.46,
+      "probability": 0.85
+    },
+    {
+      "word": "एक",
+      "start": 10.58,
+      "end": 11.58,
+      "probability": 0.998
+    },
+    {
+      "word": "रिंग",
+      "start": 11.58,
+      "end": 11.78,
+      "probability": 0.879
+    },
+    {
+      "word": "मेरी",
+      "start": 11.78,
+      "end": 12,
+      "probability": 0.996
+    },
+    {
+      "word": "तरफ",
+      "start": 12,
+      "end": 12.18,
+      "probability": 0.98
+    },
+    {
+      "word": "बढ़ा",
+      "start": 12.18,
+      "end": 12.46,
+      "probability": 0.997
+    },
+    {
+      "word": "दी,",
+      "start": 12.46,
+      "end": 12.62,
+      "probability": 0.989
+    },
+    {
+      "word": "बोला",
+      "start": 13.18,
+      "end": 13.7,
+      "probability": 0.976
+    },
+    {
+      "word": "बस",
+      "start": 13.7,
+      "end": 13.88,
+      "probability": 0.967
+    },
+    {
+      "word": "पहन",
+      "start": 13.88,
+      "end": 14.16,
+      "probability": 0.98
+    },
+    {
+      "word": "लो,",
+      "start": 14.16,
+      "end": 14.34,
+      "probability": 0.984
+    },
+    {
+      "word": "मैंने",
+      "start": 14.72,
+      "end": 15.02,
+      "probability": 0.993
+    },
+    {
+      "word": "पूछा",
+      "start": 15.02,
+      "end": 15.26,
+      "probability": 0.953
+    },
+    {
+      "word": "क्या",
+      "start": 15.26,
+      "end": 15.5,
+      "probability": 0.962
+    },
+    {
+      "word": "है",
+      "start": 15.5,
+      "end": 15.66,
+      "probability": 0.937
+    },
+    {
+      "word": "ये,",
+      "start": 15.66,
+      "end": 15.82,
+      "probability": 0.856
+    },
+    {
+      "word": "क्या",
+      "start": 16.08,
+      "end": 16.56,
+      "probability": 0.989
+    },
+    {
+      "word": "होगा",
+      "start": 16.56,
+      "end": 16.82,
+      "probability": 0.998
+    },
+    {
+      "word": "इस",
+      "start": 16.82,
+      "end": 16.98,
+      "probability": 0.735
+    },
+    {
+      "word": "से",
+      "start": 16.98,
+      "end": 17.1,
+      "probability": 0.842
+    },
+    {
+      "word": "लेकिन",
+      "start": 17.1,
+      "end": 17.4,
+      "probability": 0.993
+    },
+    {
+      "word": "उसने",
+      "start": 17.4,
+      "end": 17.98,
+      "probability": 0.976
+    },
+    {
+      "word": "कुछ",
+      "start": 17.98,
+      "end": 18.16,
+      "probability": 0.997
+    },
+    {
+      "word": "नहीं",
+      "start": 18.16,
+      "end": 18.3,
+      "probability": 0.987
+    },
+    {
+      "word": "बताया",
+      "start": 18.3,
+      "end": 18.64,
+      "probability": 0.994
+    },
+    {
+      "word": "बस",
+      "start": 18.64,
+      "end": 18.84,
+      "probability": 0.925
+    },
+    {
+      "word": "इतना",
+      "start": 18.84,
+      "end": 19.1,
+      "probability": 0.998
+    },
+    {
+      "word": "कहा",
+      "start": 19.1,
+      "end": 19.38,
+      "probability": 0.989
+    },
+    {
+      "word": "अभी",
+      "start": 19.38,
+      "end": 20,
+      "probability": 0.981
+    },
+    {
+      "word": "पहन",
+      "start": 20,
+      "end": 20.26,
+      "probability": 0.98
+    },
+    {
+      "word": "लो",
+      "start": 20.26,
+      "end": 20.42,
+      "probability": 0.933
+    },
+    {
+      "word": "बाद",
+      "start": 20.42,
+      "end": 20.68,
+      "probability": 0.981
+    },
+    {
+      "word": "में",
+      "start": 20.68,
+      "end": 20.78,
+      "probability": 0.996
+    },
+    {
+      "word": "बताऊंगी",
+      "start": 20.78,
+      "end": 21.24,
+      "probability": 0.969
+    },
+    {
+      "word": "तो",
+      "start": 21.24,
+      "end": 22.02,
+      "probability": 0.976
+    },
+    {
+      "word": "फिर",
+      "start": 22.02,
+      "end": 22.3,
+      "probability": 0.993
+    },
+    {
+      "word": "मैंने",
+      "start": 22.3,
+      "end": 22.54,
+      "probability": 0.977
+    },
+    {
+      "word": "भी",
+      "start": 22.54,
+      "end": 22.66,
+      "probability": 0.988
+    },
+    {
+      "word": "जादा",
+      "start": 22.66,
+      "end": 22.9,
+      "probability": 0.885
+    },
+    {
+      "word": "सवाल",
+      "start": 22.9,
+      "end": 23.22,
+      "probability": 0.995
+    },
+    {
+      "word": "नहीं",
+      "start": 23.22,
+      "end": 23.4,
+      "probability": 0.992
+    },
+    {
+      "word": "किया",
+      "start": 23.4,
+      "end": 23.64,
+      "probability": 0.995
+    },
+    {
+      "word": "और",
+      "start": 23.64,
+      "end": 23.84,
+      "probability": 0.994
+    },
+    {
+      "word": "पहन",
+      "start": 23.84,
+      "end": 24.1,
+      "probability": 0.998
+    },
+    {
+      "word": "लिया",
+      "start": 24.1,
+      "end": 24.38,
+      "probability": 0.995
+    },
+    {
+      "word": "कुछ",
+      "start": 24.38,
+      "end": 25.2,
+      "probability": 0.984
+    },
+    {
+      "word": "टाइम",
+      "start": 25.2,
+      "end": 25.42,
+      "probability": 0.943
+    },
+    {
+      "word": "बात",
+      "start": 25.42,
+      "end": 25.64,
+      "probability": 0.988
+    },
+    {
+      "word": "देखा",
+      "start": 25.64,
+      "end": 25.96,
+      "probability": 0.999
+    },
+    {
+      "word": "कि",
+      "start": 25.96,
+      "end": 26.18,
+      "probability": 0.968
+    },
+    {
+      "word": "revenue",
+      "start": 26.18,
+      "end": 26.48,
+      "probability": 0.887
+    },
+    {
+      "word": "धीरे",
+      "start": 26.48,
+      "end": 27,
+      "probability": 0.988
+    },
+    {
+      "word": "-धीरे",
+      "start": 27,
+      "end": 27.28,
+      "probability": 0.929
+    },
+    {
+      "word": "बढ़ने",
+      "start": 27.28,
+      "end": 27.64,
+      "probability": 0.997
+    },
+    {
+      "word": "लगा",
+      "start": 27.64,
+      "end": 27.92,
+      "probability": 0.999
+    },
+    {
+      "word": "था",
+      "start": 27.92,
+      "end": 28.12,
+      "probability": 0.995
+    },
+    {
+      "word": "और",
+      "start": 28.74,
+      "end": 29.22,
+      "probability": 0.957
+    },
+    {
+      "word": "मैंने",
+      "start": 29.22,
+      "end": 29.5,
+      "probability": 0.991
+    },
+    {
+      "word": "एक",
+      "start": 29.5,
+      "end": 29.62,
+      "probability": 0.999
+    },
+    {
+      "word": "नई",
+      "start": 29.62,
+      "end": 29.82,
+      "probability": 0.991
+    },
+    {
+      "word": "ब्रांच",
+      "start": 29.82,
+      "end": 30.16,
+      "probability": 0.961
+    },
+    {
+      "word": "भी",
+      "start": 30.16,
+      "end": 30.32,
+      "probability": 0.997
+    },
+    {
+      "word": "खोल",
+      "start": 30.32,
+      "end": 30.6,
+      "probability": 0.983
+    },
+    {
+      "word": "ली",
+      "start": 30.6,
+      "end": 30.74,
+      "probability": 0.987
+    },
+    {
+      "word": "जब",
+      "start": 30.74,
+      "end": 31.4,
+      "probability": 0.986
+    },
+    {
+      "word": "मैंने",
+      "start": 31.4,
+      "end": 31.66,
+      "probability": 0.996
+    },
+    {
+      "word": "ये",
+      "start": 31.66,
+      "end": 31.78,
+      "probability": 0.987
+    },
+    {
+      "word": "बात",
+      "start": 31.78,
+      "end": 31.98,
+      "probability": 0.998
+    },
+    {
+      "word": "wife",
+      "start": 31.98,
+      "end": 32.18,
+      "probability": 0.781
+    },
+    {
+      "word": "को",
+      "start": 32.18,
+      "end": 32.36,
+      "probability": 0.998
+    },
+    {
+      "word": "excited",
+      "start": 32.36,
+      "end": 32.68,
+      "probability": 0.995
+    },
+    {
+      "word": "हो",
+      "start": 32.68,
+      "end": 32.92,
+      "probability": 0.999
+    },
+    {
+      "word": "के",
+      "start": 32.92,
+      "end": 33.02,
+      "probability": 0.667
+    },
+    {
+      "word": "बताई",
+      "start": 33.02,
+      "end": 33.34,
+      "probability": 0.995
+    },
+    {
+      "word": "तब",
+      "start": 33.34,
+      "end": 34.12,
+      "probability": 0.989
+    },
+    {
+      "word": "उसने",
+      "start": 34.12,
+      "end": 34.38,
+      "probability": 0.995
+    },
+    {
+      "word": "बोला",
+      "start": 34.38,
+      "end": 34.66,
+      "probability": 0.994
+    },
+    {
+      "word": "ये",
+      "start": 34.66,
+      "end": 34.94,
+      "probability": 0.986
+    },
+    {
+      "word": "सब",
+      "start": 34.94,
+      "end": 35.14,
+      "probability": 0.998
+    },
+    {
+      "word": "उस",
+      "start": 35.14,
+      "end": 35.3,
+      "probability": 0.997
+    },
+    {
+      "word": "रिंग",
+      "start": 35.3,
+      "end": 35.52,
+      "probability": 0.907
+    },
+    {
+      "word": "की",
+      "start": 35.52,
+      "end": 35.62,
+      "probability": 0.997
+    },
+    {
+      "word": "वज़े",
+      "start": 35.62,
+      "end": 35.86,
+      "probability": 0.967
+    },
+    {
+      "word": "से",
+      "start": 35.86,
+      "end": 35.98,
+      "probability": 0.971
+    },
+    {
+      "word": "हुआ",
+      "start": 35.98,
+      "end": 36.2,
+      "probability": 0.995
+    },
+    {
+      "word": "तो",
+      "start": 36.2,
+      "end": 37.1,
+      "probability": 0.998
+    },
+    {
+      "word": "मैंने",
+      "start": 37.1,
+      "end": 37.3,
+      "probability": 0.998
+    },
+    {
+      "word": "उसे",
+      "start": 37.3,
+      "end": 37.54,
+      "probability": 0.997
+    },
+    {
+      "word": "बोला",
+      "start": 37.54,
+      "end": 37.9,
+      "probability": 0.999
+    },
+    {
+      "word": "इस",
+      "start": 37.9,
+      "end": 38.78,
+      "probability": 0.996
+    },
+    {
+      "word": "रिंग",
+      "start": 38.78,
+      "end": 39.02,
+      "probability": 0.999
+    },
+    {
+      "word": "के",
+      "start": 39.02,
+      "end": 39.12,
+      "probability": 0.977
+    },
+    {
+      "word": "वज़े",
+      "start": 39.12,
+      "end": 39.38,
+      "probability": 0.998
+    },
+    {
+      "word": "से",
+      "start": 39.38,
+      "end": 39.56,
+      "probability": 0.999
+    },
+    {
+      "word": "और",
+      "start": 39.56,
+      "end": 39.9,
+      "probability": 0.996
+    },
+    {
+      "word": "वो",
+      "start": 39.9,
+      "end": 40.06,
+      "probability": 0.993
+    },
+    {
+      "word": "कैसे",
+      "start": 40.06,
+      "end": 40.4,
+      "probability": 0.998
+    },
+    {
+      "word": "तो",
+      "start": 40.4,
+      "end": 40.9,
+      "probability": 0.994
+    },
+    {
+      "word": "पता",
+      "start": 40.9,
+      "end": 41.18,
+      "probability": 0.895
+    },
+    {
+      "word": "चला",
+      "start": 41.18,
+      "end": 41.4,
+      "probability": 0.982
+    },
+    {
+      "word": "उसने",
+      "start": 41.4,
+      "end": 41.74,
+      "probability": 0.994
+    },
+    {
+      "word": "एनी",
+      "start": 41.74,
+      "end": 42,
+      "probability": 0.681
+    },
+    {
+      "word": "टाइम",
+      "start": 42,
+      "end": 42.2,
+      "probability": 0.941
+    },
+    {
+      "word": "आस्ट्रो",
+      "start": 42.2,
+      "end": 42.56,
+      "probability": 0.88
+    },
+    {
+      "word": "पे",
+      "start": 42.56,
+      "end": 42.72,
+      "probability": 0.918
+    },
+    {
+      "word": "एक",
+      "start": 42.72,
+      "end": 42.94,
+      "probability": 0.999
+    },
+    {
+      "word": "अस्ट्रोलोजर",
+      "start": 42.94,
+      "end": 43.48,
+      "probability": 0.928
+    },
+    {
+      "word": "से",
+      "start": 43.48,
+      "end": 43.64,
+      "probability": 0.998
+    },
+    {
+      "word": "मेरी",
+      "start": 43.64,
+      "end": 43.86,
+      "probability": 0.997
+    },
+    {
+      "word": "प्रॉब्लम",
+      "start": 43.86,
+      "end": 44.2,
+      "probability": 0.917
+    },
+    {
+      "word": "डिसकस",
+      "start": 44.2,
+      "end": 44.56,
+      "probability": 0.937
+    },
+    {
+      "word": "की",
+      "start": 44.56,
+      "end": 44.74,
+      "probability": 0.992
+    },
+    {
+      "word": "थी",
+      "start": 44.74,
+      "end": 44.92,
+      "probability": 0.997
+    },
+    {
+      "word": "उन्होंने",
+      "start": 45.42,
+      "end": 45.86,
+      "probability": 0.96
+    },
+    {
+      "word": "ही",
+      "start": 45.86,
+      "end": 45.98,
+      "probability": 0.991
+    },
+    {
+      "word": "ये",
+      "start": 45.98,
+      "end": 46.14,
+      "probability": 0.96
+    },
+    {
+      "word": "सिट्रीन",
+      "start": 46.14,
+      "end": 46.5,
+      "probability": 0.956
+    },
+    {
+      "word": "सजेस्ट",
+      "start": 46.5,
+      "end": 46.88,
+      "probability": 0.964
+    },
+    {
+      "word": "किया",
+      "start": 46.88,
+      "end": 47.14,
+      "probability": 0.998
+    },
+    {
+      "word": "था",
+      "start": 47.14,
+      "end": 47.34,
+      "probability": 0.997
+    },
+    {
+      "word": "और",
+      "start": 47.34,
+      "end": 48.06,
+      "probability": 0.995
+    },
+    {
+      "word": "तब",
+      "start": 48.06,
+      "end": 48.26,
+      "probability": 0.994
+    },
+    {
+      "word": "से",
+      "start": 48.26,
+      "end": 48.4,
+      "probability": 0.836
+    },
+    {
+      "word": "ये",
+      "start": 48.4,
+      "end": 48.54,
+      "probability": 0.984
+    },
+    {
+      "word": "रिंग",
+      "start": 48.54,
+      "end": 48.72,
+      "probability": 0.99
+    },
+    {
+      "word": "मेरे",
+      "start": 48.72,
+      "end": 48.94,
+      "probability": 0.999
+    },
+    {
+      "word": "साथ",
+      "start": 48.94,
+      "end": 49.22,
+      "probability": 0.997
+    },
+    {
+      "word": "ही",
+      "start": 49.22,
+      "end": 49.36,
+      "probability": 0.996
+    },
+    {
+      "word": "है",
+      "start": 49.36,
+      "end": 49.46,
+      "probability": 0.987
+    }
+  ],
+  "captions": [
+    {
+      "id": "cap_1794997748101_1",
+      "wordIndexes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "locked": true
+    },
+    {
+      "id": "cap_1794997748101_2",
+      "wordIndexes": [
+        5
+      ],
+      "locked": true
+    },
+    {
+      "id": "cap_1794997748101_3",
+      "wordIndexes": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "locked": true
+    },
+    {
+      "id": "cap_1794997748101_5",
+      "wordIndexes": [
+        12,
+        13,
+        14
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_6",
+      "wordIndexes": [
+        15,
+        16,
+        17
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_7",
+      "wordIndexes": [
+        18,
+        19,
+        20
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_8",
+      "wordIndexes": [
+        21,
+        22,
+        23
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_9",
+      "wordIndexes": [
+        24,
+        25
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_10",
+      "wordIndexes": [
+        26,
+        27,
+        28
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_11",
+      "wordIndexes": [
+        29,
+        30,
+        31
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_12",
+      "wordIndexes": [
+        32,
+        33,
+        34
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_13",
+      "wordIndexes": [
+        35,
+        36,
+        37
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_14",
+      "wordIndexes": [
+        38,
+        39,
+        40
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_15",
+      "wordIndexes": [
+        41,
+        42,
+        43
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_16",
+      "wordIndexes": [
+        44,
+        45,
+        46
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_17",
+      "wordIndexes": [
+        47,
+        48,
+        49
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_18",
+      "wordIndexes": [
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "locked": true
+    },
+    {
+      "id": "cap_1794997748101_20",
+      "wordIndexes": [
+        56,
+        57,
+        58,
+        59
+      ],
+      "locked": true
+    },
+    {
+      "id": "cap_1794997748101_21",
+      "wordIndexes": [
+        60,
+        61
+      ],
+      "locked": true
+    },
+    {
+      "id": "cap_1794997748101_22",
+      "wordIndexes": [
+        62,
+        63
+      ],
+      "locked": true
+    },
+    {
+      "id": "cap_1794997748101_23",
+      "wordIndexes": [
+        64,
+        65,
+        66,
+        67
+      ],
+      "locked": true
+    },
+    {
+      "id": "cap_1794997748101_24",
+      "wordIndexes": [
+        68,
+        69,
+        70
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_25",
+      "wordIndexes": [
+        71,
+        72,
+        73
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_26",
+      "wordIndexes": [
+        74,
+        75,
+        76
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_27",
+      "wordIndexes": [
+        77,
+        78,
+        79
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_28",
+      "wordIndexes": [
+        80,
+        81,
+        82
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_29",
+      "wordIndexes": [
+        83,
+        84,
+        85
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_30",
+      "wordIndexes": [
+        86
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_31",
+      "wordIndexes": [
+        87,
+        88,
+        89
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_32",
+      "wordIndexes": [
+        90,
+        91,
+        92
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_33",
+      "wordIndexes": [
+        93,
+        94,
+        95
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_34",
+      "wordIndexes": [
+        96,
+        97,
+        98
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_35",
+      "wordIndexes": [
+        99,
+        100,
+        101
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_36",
+      "wordIndexes": [
+        102,
+        103,
+        104
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_37",
+      "wordIndexes": [
+        105,
+        106,
+        107
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_38",
+      "wordIndexes": [
+        108,
+        109,
+        110
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_39",
+      "wordIndexes": [
+        111,
+        112,
+        113
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_40",
+      "wordIndexes": [
+        114,
+        115,
+        116
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_41",
+      "wordIndexes": [
+        117,
+        118,
+        119
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_42",
+      "wordIndexes": [
+        120,
+        121,
+        122
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_43",
+      "wordIndexes": [
+        123,
+        124,
+        125
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_44",
+      "wordIndexes": [
+        126,
+        127,
+        128
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_45",
+      "wordIndexes": [
+        129,
+        130,
+        131
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_46",
+      "wordIndexes": [
+        132,
+        133,
+        134
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_47",
+      "wordIndexes": [
+        135,
+        136,
+        137
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_48",
+      "wordIndexes": [
+        138,
+        139,
+        140
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_49",
+      "wordIndexes": [
+        141,
+        142,
+        143
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_50",
+      "wordIndexes": [
+        144,
+        145,
+        146
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_51",
+      "wordIndexes": [
+        147,
+        148,
+        149
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_52",
+      "wordIndexes": [
+        150,
+        151,
+        152
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_53",
+      "wordIndexes": [
+        153,
+        154,
+        155
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_54",
+      "wordIndexes": [
+        156,
+        157,
+        158
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1794997748101_55",
+      "wordIndexes": [
+        159
+      ],
+      "locked": false
+    }
+  ],
+  "grouping": {
+    "maxWords": 3,
+    "breakSentence": true,
+    "breakPause": 0.5
+  },
+  "scriptMode": "devanagari",
+  "englishInLatin": true,
+  "captionStyle": {
+    "preset": "bold-yellow",
+    "fontFamily": "Noto Sans Devanagari",
+    "fontSizePercent": 5.5,
+    "textAlign": "center",
+    "position": "bottom",
+    "verticalOffset": 0,
+    "textColor": "#facc15",
+    "highlightColor": "#ffffff",
+    "hasStroke": true,
+    "strokeColor": "#000000",
+    "strokeWidth": 3,
+    "backgroundBox": false,
+    "backgroundColor": "#000000",
+    "backgroundOpacity": 0.7,
+    "backgroundPadding": 12,
+    "borderRadius": 8,
+    "lineSpacing": 1.35,
+    "uppercase": false,
+    "animation": "none",
+    "animationSpeed": "normal",
+    "scriptMode": "devanagari"
+  },
+  "exportHistory": []
+}

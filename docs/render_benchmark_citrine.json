@@ -1,0 +1,16 @@
+{
+  "prores": {
+    "timeSec": 73.05,
+    "sizeMB": 184.52
+  },
+  "webm": {
+    "timeSec": 98.12,
+    "sizeMB": 2.2
+  },
+  "burnedIn": {
+    "overlayTimeSec": 73.05,
+    "compositeTimeSec": 18.83,
+    "totalTimeSec": 91.88,
+    "sizeMB": 17.42
+  }
+}

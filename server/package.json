@@ -1,0 +1,25 @@
+{
+  "name": "captionlab-server",
+  "version": "1.0.0",
+  "description": "CaptionLab Local Backend Server",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@fontsource/hind": "^5.3.0",
+    "@fontsource/inter": "^5.3.0",
+    "@fontsource/montserrat": "^5.3.0",
+    "@fontsource/noto-sans-devanagari": "^5.3.0",
+    "@fontsource/poppins": "^5.3.0",
+    "@fontsource/rozha-one": "^5.3.0",
+    "@remotion/bundler": "^4.0.544",
+    "@remotion/renderer": "^4.0.544",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1",
+    "puppeteer-core": "^25.17.0",
+    "remotion": "^4.0.544"
+  }
+}

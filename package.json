@@ -1,0 +1,21 @@
+{
+  "name": "captionlab",
+  "version": "1.0.0",
+  "description": "Local word-level subtitle and transcript generator for Windows",
+  "scripts": {
+    "start": "start.bat",
+    "test:unit": "node tests/unit/run_all_unit_tests.js",
+    "test:e2e": "node tests/e2e/run_all_e2e_tests.js",
+    "test:golden": "python tests/golden/run_golden_test.py",
+    "server": "cd server && npm start",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "build:client": "cd client && npm run build"
+  },
+  "author": "CaptionLab",
+  "license": "MIT",
+  "dependencies": {
+    "@fontsource/inter": "^5.3.0",
+    "@fontsource/rozha-one": "^5.3.0"
+  }
+}

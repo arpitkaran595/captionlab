@@ -1,0 +1,232 @@
+{
+  "version": "1.0",
+  "metadata": {
+    "source_audio": "D:\\Documents\\ALL Tools\\CaptionLab\\data\\temp\\139c7eae-9ec6-4306-ac1a-c07817061dfa.wav",
+    "duration": 5.99,
+    "language": "hi",
+    "detected_language": "hi",
+    "language_probability": 1,
+    "model": "large-v3-turbo",
+    "device": "cpu",
+    "compute_type": "int8",
+    "elapsed_seconds": 6.64,
+    "total_words": 15,
+    "total_segments": 2,
+    "width": 1280,
+    "height": 720,
+    "fps": 25,
+    "rotation": 0,
+    "video": {
+      "rawWidth": 1280,
+      "rawHeight": 720,
+      "rotation": 0,
+      "sar": 1,
+      "sampleAspectRatio": "1:1",
+      "fps": 25,
+      "effectiveWidth": 1280,
+      "effectiveHeight": 720,
+      "isPortrait": false,
+      "aspectRatio": 1.778
+    }
+  },
+  "words": [
+    {
+      "word": "Welcome",
+      "start": 0,
+      "end": 0.4,
+      "probability": 0.05
+    },
+    {
+      "word": "to",
+      "start": 0.4,
+      "end": 0.64,
+      "probability": 0.983
+    },
+    {
+      "word": "Caption",
+      "start": 0.64,
+      "end": 1.08,
+      "probability": 0.855
+    },
+    {
+      "word": "Lab.",
+      "start": 1.08,
+      "end": 1.4,
+      "probability": 0.792
+    },
+    {
+      "word": "This",
+      "start": 1.86,
+      "end": 2.54,
+      "probability": 0.886
+    },
+    {
+      "word": "is",
+      "start": 2.54,
+      "end": 2.68,
+      "probability": 0.995
+    },
+    {
+      "word": "a",
+      "start": 2.68,
+      "end": 2.8,
+      "probability": 0.998
+    },
+    {
+      "word": "local",
+      "start": 2.8,
+      "end": 3.04,
+      "probability": 0.959
+    },
+    {
+      "word": "word",
+      "start": 3.04,
+      "end": 3.34,
+      "probability": 0.911
+    },
+    {
+      "word": "-level",
+      "start": 3.34,
+      "end": 3.62,
+      "probability": 0.8
+    },
+    {
+      "word": "subtitle",
+      "start": 3.62,
+      "end": 4.34,
+      "probability": 0.977
+    },
+    {
+      "word": "generator",
+      "start": 4.34,
+      "end": 4.78,
+      "probability": 0.976
+    },
+    {
+      "word": "running",
+      "start": 4.78,
+      "end": 5.14,
+      "probability": 0.991
+    },
+    {
+      "word": "completely",
+      "start": 5.14,
+      "end": 5.66,
+      "probability": 0.998
+    },
+    {
+      "word": "off",
+      "start": 5.66,
+      "end": 5.96,
+      "probability": 0.966
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "start": 0,
+      "end": 1.4,
+      "text": "Welcome to Caption Lab.",
+      "words": [
+        {
+          "word": "Welcome",
+          "start": 0,
+          "end": 0.4,
+          "probability": 0.05
+        },
+        {
+          "word": "to",
+          "start": 0.4,
+          "end": 0.64,
+          "probability": 0.983
+        },
+        {
+          "word": "Caption",
+          "start": 0.64,
+          "end": 1.08,
+          "probability": 0.855
+        },
+        {
+          "word": "Lab.",
+          "start": 1.08,
+          "end": 1.4,
+          "probability": 0.792
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 1.86,
+      "end": 5.96,
+      "text": "This is a local word-level subtitle generator running completely off",
+      "words": [
+        {
+          "word": "This",
+          "start": 1.86,
+          "end": 2.54,
+          "probability": 0.886
+        },
+        {
+          "word": "is",
+          "start": 2.54,
+          "end": 2.68,
+          "probability": 0.995
+        },
+        {
+          "word": "a",
+          "start": 2.68,
+          "end": 2.8,
+          "probability": 0.998
+        },
+        {
+          "word": "local",
+          "start": 2.8,
+          "end": 3.04,
+          "probability": 0.959
+        },
+        {
+          "word": "word",
+          "start": 3.04,
+          "end": 3.34,
+          "probability": 0.911
+        },
+        {
+          "word": "-level",
+          "start": 3.34,
+          "end": 3.62,
+          "probability": 0.8
+        },
+        {
+          "word": "subtitle",
+          "start": 3.62,
+          "end": 4.34,
+          "probability": 0.977
+        },
+        {
+          "word": "generator",
+          "start": 4.34,
+          "end": 4.78,
+          "probability": 0.976
+        },
+        {
+          "word": "running",
+          "start": 4.78,
+          "end": 5.14,
+          "probability": 0.991
+        },
+        {
+          "word": "completely",
+          "start": 5.14,
+          "end": 5.66,
+          "probability": 0.998
+        },
+        {
+          "word": "off",
+          "start": 5.66,
+          "end": 5.96,
+          "probability": 0.966
+        }
+      ]
+    }
+  ]
+}

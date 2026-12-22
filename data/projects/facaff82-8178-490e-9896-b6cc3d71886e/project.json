@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "id": "facaff82-8178-490e-9896-b6cc3d71886e",
+  "name": "test_speech",
+  "createdAt": "2026-11-23T05:21:42.710Z",
+  "updatedAt": "2026-11-23T05:21:42.710Z",
+  "sourceVideo": {
+    "filename": "facaff82-8178-490e-9896-b6cc3d71886e.mp4",
+    "path": "source.mp4",
+    "size": 62521,
+    "duration": 5.99,
+    "width": 1280,
+    "height": 720,
+    "rotation": 0,
+    "fps": 25
+  },
+  "language": "hi",
+  "transcription": {
+    "status": "completed",
+    "metadata": {
+      "source_audio": "D:\\Documents\\ALL Tools\\CaptionLab\\data\\temp\\facaff82-8178-490e-9896-b6cc3d71886e.wav",
+      "duration": 5.99,
+      "language": "hi",
+      "detected_language": "hi",
+      "language_probability": 1,
+      "model": "large-v3-turbo",
+      "device": "cuda",
+      "compute_type": "int8_float16",
+      "elapsed_seconds": 31.56,
+      "total_words": 15,
+      "total_segments": 2
+    }
+  },
+  "words": [
+    {
+      "word": "Welcome",
+      "start": 0,
+      "end": 0.4,
+      "probability": 0.036
+    },
+    {
+      "word": "to",
+      "start": 0.4,
+      "end": 0.64,
+      "probability": 0.982
+    },
+    {
+      "word": "Caption",
+      "start": 0.64,
+      "end": 1.08,
+      "probability": 0.847
+    },
+    {
+      "word": "Lab.",
+      "start": 1.08,
+      "end": 1.4,
+      "probability": 0.777
+    },
+    {
+      "word": "This",
+      "start": 1.88,
+      "end": 2.54,
+      "probability": 0.883
+    },
+    {
+      "word": "is",
+      "start": 2.54,
+      "end": 2.68,
+      "probability": 0.996
+    },
+    {
+      "word": "a",
+      "start": 2.68,
+      "end": 2.8,
+      "probability": 0.998
+    },
+    {
+      "word": "local",
+      "start": 2.8,
+      "end": 3.04,
+      "probability": 0.966
+    },
+    {
+      "word": "word",
+      "start": 3.04,
+      "end": 3.34,
+      "probability": 0.891
+    },
+    {
+      "word": "-level",
+      "start": 3.34,
+      "end": 3.62,
+      "probability": 0.828
+    },
+    {
+      "word": "subtitle",
+      "start": 3.62,
+      "end": 4.34,
+      "probability": 0.982
+    },
+    {
+      "word": "generator",
+      "start": 4.34,
+      "end": 4.8,
+      "probability": 0.982
+    },
+    {
+      "word": "running",
+      "start": 4.8,
+      "end": 5.14,
+      "probability": 0.993
+    },
+    {
+      "word": "completely",
+      "start": 5.14,
+      "end": 5.66,
+      "probability": 0.998
+    },
+    {
+      "word": "off",
+      "start": 5.66,
+      "end": 5.96,
+      "probability": 0.971
+    }
+  ],
+  "captions": [],
+  "grouping": {
+    "maxWords": 3,
+    "breakSentence": true,
+    "breakPause": 0.5
+  },
+  "scriptMode": "devanagari",
+  "englishInLatin": true,
+  "captionStyle": {
+    "preset": "bold-yellow",
+    "fontFamily": "Noto Sans Devanagari",
+    "fontSizePercent": 5.5,
+    "textAlign": "center",
+    "position": "bottom",
+    "verticalOffset": 0,
+    "textColor": "#facc15",
+    "highlightColor": "#ffffff",
+    "hasStroke": true,
+    "strokeColor": "#000000",
+    "strokeWidth": 3,
+    "backgroundBox": false,
+    "backgroundColor": "#000000",
+    "backgroundOpacity": 0.7,
+    "backgroundPadding": 12,
+    "borderRadius": 8,
+    "lineSpacing": 1.35,
+    "uppercase": false,
+    "animation": "none",
+    "animationSpeed": "normal",
+    "scriptMode": "devanagari"
+  },
+  "exportHistory": []
+}

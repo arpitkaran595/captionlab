@@ -1,0 +1,1254 @@
+{
+  "schemaVersion": 1,
+  "id": "proj_1795753784357_smv6b",
+  "name": "Sqyare",
+  "createdAt": "2026-11-27T04:29:45.160Z",
+  "updatedAt": "2026-12-01T05:42:10.457Z",
+  "sourceVideo": {
+    "filename": "proj_upload_1795753783586_06d60eed.mp4",
+    "path": "source.mp4",
+    "size": 82669470,
+    "duration": 44.991292,
+    "width": 1440,
+    "height": 1440,
+    "rotation": 0,
+    "fps": 30.01
+  },
+  "language": "en",
+  "transcription": {
+    "status": "completed",
+    "metadata": {
+      "source_audio": "D:\\Documents\\ALL Tools\\CaptionLab\\data\\temp\\proj_1795753784357_smv6b.wav",
+      "duration": 44.99,
+      "language": "en",
+      "detected_language": "en",
+      "language_probability": 1,
+      "model": "medium",
+      "device": "cuda",
+      "compute_type": "int8_float16",
+      "model_device_display": "medium on GPU",
+      "device_reason": "VRAM sufficient (2.4 GB free)",
+      "elapsed_seconds": 107.12,
+      "timing_breakdown": {
+        "model_load": 70.47,
+        "vad": 1.02,
+        "transcription": 35.63,
+        "gap_recovery": 0,
+        "sanitize": 0,
+        "total": 107.12
+      },
+      "gap_recovery_status": "Skipped (no gaps > 2.0s)",
+      "total_words": 103,
+      "total_segments": 7,
+      "potential_gaps": [],
+      "recovered_gaps_count": 0,
+      "sanitized_ufffd_count": 0,
+      "initial_prompt": "ज़्यादा, चुपचाप, वजह, Astro",
+      "use_glossary_prompt": true
+    },
+    "stage": "finished",
+    "progress": 100
+  },
+  "words": [
+    {
+      "word": "She",
+      "start": 0,
+      "end": 0.36,
+      "probability": 0.835,
+      "original_word": "She",
+      "word_roman": "She"
+    },
+    {
+      "word": "asked",
+      "start": 0.36,
+      "end": 0.76,
+      "probability": 0.989,
+      "original_word": "asked",
+      "word_roman": "asked"
+    },
+    {
+      "word": "me",
+      "start": 0.76,
+      "end": 0.98,
+      "probability": 0.991,
+      "original_word": "me",
+      "word_roman": "me"
+    },
+    {
+      "word": "if",
+      "start": 0.98,
+      "end": 1.12,
+      "probability": 0.992,
+      "original_word": "if",
+      "word_roman": "if"
+    },
+    {
+      "word": "her",
+      "start": 1.12,
+      "end": 1.4,
+      "probability": 0.995,
+      "original_word": "her",
+      "word_roman": "her"
+    },
+    {
+      "word": "ex",
+      "start": 1.4,
+      "end": 1.56,
+      "probability": 0.997,
+      "original_word": "ex",
+      "word_roman": "ex"
+    },
+    {
+      "word": "would",
+      "start": 1.56,
+      "end": 1.78,
+      "probability": 0.985,
+      "original_word": "would",
+      "word_roman": "would"
+    },
+    {
+      "word": "come",
+      "start": 1.78,
+      "end": 2.12,
+      "probability": 0.996,
+      "original_word": "come",
+      "word_roman": "come"
+    },
+    {
+      "word": "back.",
+      "start": 2.12,
+      "end": 2.38,
+      "probability": 0.996,
+      "original_word": "back.",
+      "word_roman": "back."
+    },
+    {
+      "word": "I",
+      "start": 2.52,
+      "end": 2.54,
+      "probability": 0.987,
+      "original_word": "I",
+      "word_roman": "I"
+    },
+    {
+      "word": "told",
+      "start": 2.54,
+      "end": 2.8,
+      "probability": 0.998,
+      "original_word": "told",
+      "word_roman": "told"
+    },
+    {
+      "word": "her",
+      "start": 2.8,
+      "end": 3.24,
+      "probability": 0.998,
+      "original_word": "her",
+      "word_roman": "her"
+    },
+    {
+      "word": "this",
+      "start": 3.24,
+      "end": 3.64,
+      "probability": 0.572,
+      "original_word": "this",
+      "word_roman": "this"
+    },
+    {
+      "word": "Friday,",
+      "start": 3.64,
+      "end": 4.22,
+      "probability": 0.964,
+      "original_word": "Friday,",
+      "word_roman": "Friday,"
+    },
+    {
+      "word": "9",
+      "start": 4.8,
+      "end": 4.98,
+      "probability": 0.96,
+      "original_word": "9",
+      "word_roman": "9"
+    },
+    {
+      "word": ".17",
+      "start": 4.98,
+      "end": 5.5,
+      "probability": 0.873,
+      "original_word": ".17",
+      "word_roman": ".17"
+    },
+    {
+      "word": "PM.",
+      "start": 5.5,
+      "end": 6.08,
+      "probability": 0.26,
+      "original_word": "PM.",
+      "word_roman": "PM."
+    },
+    {
+      "word": "Four",
+      "start": 7.06,
+      "end": 7.36,
+      "probability": 0.816,
+      "original_word": "Four",
+      "word_roman": "Four"
+    },
+    {
+      "word": "months",
+      "start": 7.36,
+      "end": 7.72,
+      "probability": 0.991,
+      "original_word": "months",
+      "word_roman": "months"
+    },
+    {
+      "word": "no",
+      "start": 7.72,
+      "end": 8.06,
+      "probability": 0.652,
+      "original_word": "no",
+      "word_roman": "no"
+    },
+    {
+      "word": "contact,",
+      "start": 8.06,
+      "end": 8.36,
+      "probability": 0.805,
+      "original_word": "contact,",
+      "word_roman": "contact,"
+    },
+    {
+      "word": "so",
+      "start": 8.52,
+      "end": 8.62,
+      "probability": 0.981,
+      "original_word": "so",
+      "word_roman": "so"
+    },
+    {
+      "word": "of",
+      "start": 8.62,
+      "end": 8.76,
+      "probability": 0.891,
+      "original_word": "of",
+      "word_roman": "of"
+    },
+    {
+      "word": "course",
+      "start": 8.76,
+      "end": 8.9,
+      "probability": 0.998,
+      "original_word": "course",
+      "word_roman": "course"
+    },
+    {
+      "word": "she",
+      "start": 8.9,
+      "end": 9.08,
+      "probability": 0.836,
+      "original_word": "she",
+      "word_roman": "she"
+    },
+    {
+      "word": "didn't",
+      "start": 9.08,
+      "end": 9.34,
+      "probability": 0.986,
+      "original_word": "didn't",
+      "word_roman": "didn't"
+    },
+    {
+      "word": "believe",
+      "start": 9.34,
+      "end": 9.72,
+      "probability": 0.999,
+      "original_word": "believe",
+      "word_roman": "believe"
+    },
+    {
+      "word": "me.",
+      "start": 9.72,
+      "end": 10.4,
+      "probability": 0.995,
+      "original_word": "me.",
+      "word_roman": "me."
+    },
+    {
+      "word": "Friday,",
+      "start": 10.58,
+      "end": 11.06,
+      "probability": 0.979,
+      "original_word": "Friday,",
+      "word_roman": "Friday,"
+    },
+    {
+      "word": "9",
+      "start": 11.24,
+      "end": 11.54,
+      "probability": 0.995,
+      "original_word": "9",
+      "word_roman": "9"
+    },
+    {
+      "word": ".17",
+      "start": 11.54,
+      "end": 12.06,
+      "probability": 0.979,
+      "original_word": ".17",
+      "word_roman": ".17"
+    },
+    {
+      "word": "at",
+      "start": 12.06,
+      "end": 12.52,
+      "probability": 0.803,
+      "original_word": "at",
+      "word_roman": "at"
+    },
+    {
+      "word": "night.",
+      "start": 12.52,
+      "end": 12.96,
+      "probability": 0.999,
+      "original_word": "night.",
+      "word_roman": "night."
+    },
+    {
+      "word": "Her",
+      "start": 13.4,
+      "end": 13.66,
+      "probability": 0.997,
+      "original_word": "Her",
+      "word_roman": "Her"
+    },
+    {
+      "word": "phone",
+      "start": 13.66,
+      "end": 14,
+      "probability": 1,
+      "original_word": "phone",
+      "word_roman": "phone"
+    },
+    {
+      "word": "lit",
+      "start": 14,
+      "end": 14.34,
+      "probability": 0.999,
+      "original_word": "lit",
+      "word_roman": "lit"
+    },
+    {
+      "word": "up",
+      "start": 14.34,
+      "end": 14.66,
+      "probability": 0.997,
+      "original_word": "up",
+      "word_roman": "up"
+    },
+    {
+      "word": "and",
+      "start": 14.66,
+      "end": 14.86,
+      "probability": 0.786,
+      "original_word": "and",
+      "word_roman": "and"
+    },
+    {
+      "word": "she",
+      "start": 14.86,
+      "end": 15.1,
+      "probability": 0.995,
+      "original_word": "she",
+      "word_roman": "she"
+    },
+    {
+      "word": "saw",
+      "start": 15.1,
+      "end": 15.28,
+      "probability": 0.998,
+      "original_word": "saw",
+      "word_roman": "saw"
+    },
+    {
+      "word": "his",
+      "start": 15.28,
+      "end": 15.58,
+      "probability": 0.996,
+      "original_word": "his",
+      "word_roman": "his"
+    },
+    {
+      "word": "name",
+      "start": 15.58,
+      "end": 15.82,
+      "probability": 0.999,
+      "original_word": "name",
+      "word_roman": "name"
+    },
+    {
+      "word": "on",
+      "start": 15.82,
+      "end": 16,
+      "probability": 0.997,
+      "original_word": "on",
+      "word_roman": "on"
+    },
+    {
+      "word": "it.",
+      "start": 16,
+      "end": 16.24,
+      "probability": 0.999,
+      "original_word": "it.",
+      "word_roman": "it."
+    },
+    {
+      "word": "She",
+      "start": 16.62,
+      "end": 16.86,
+      "probability": 0.997,
+      "original_word": "She",
+      "word_roman": "She"
+    },
+    {
+      "word": "couldn't",
+      "start": 16.86,
+      "end": 17.2,
+      "probability": 0.995,
+      "original_word": "couldn't",
+      "word_roman": "couldn't"
+    },
+    {
+      "word": "believe",
+      "start": 17.2,
+      "end": 17.5,
+      "probability": 1,
+      "original_word": "believe",
+      "word_roman": "believe"
+    },
+    {
+      "word": "it.",
+      "start": 17.5,
+      "end": 17.84,
+      "probability": 0.992,
+      "original_word": "it.",
+      "word_roman": "it."
+    },
+    {
+      "word": "She",
+      "start": 18.08,
+      "end": 18.34,
+      "probability": 0.997,
+      "original_word": "She",
+      "word_roman": "She"
+    },
+    {
+      "word": "messaged",
+      "start": 18.34,
+      "end": 18.68,
+      "probability": 0.987,
+      "original_word": "messaged",
+      "word_roman": "messaged"
+    },
+    {
+      "word": "me",
+      "start": 18.68,
+      "end": 19.02,
+      "probability": 0.998,
+      "original_word": "me",
+      "word_roman": "me"
+    },
+    {
+      "word": "immediately",
+      "start": 19.02,
+      "end": 19.44,
+      "probability": 0.985,
+      "original_word": "immediately",
+      "word_roman": "immediately"
+    },
+    {
+      "word": "after",
+      "start": 19.44,
+      "end": 19.92,
+      "probability": 0.986,
+      "original_word": "after",
+      "word_roman": "after"
+    },
+    {
+      "word": "that.",
+      "start": 19.92,
+      "end": 20.1,
+      "probability": 0.993,
+      "original_word": "that.",
+      "word_roman": "that."
+    },
+    {
+      "word": "She",
+      "start": 20.1,
+      "end": 20.3,
+      "probability": 0.996,
+      "original_word": "She",
+      "word_roman": "She"
+    },
+    {
+      "word": "was",
+      "start": 20.3,
+      "end": 20.66,
+      "probability": 1,
+      "original_word": "was",
+      "word_roman": "was"
+    },
+    {
+      "word": "so",
+      "start": 20.66,
+      "end": 21.1,
+      "probability": 0.981,
+      "original_word": "so",
+      "word_roman": "so"
+    },
+    {
+      "word": "happy.",
+      "start": 21.1,
+      "end": 21.56,
+      "probability": 0.994,
+      "original_word": "happy.",
+      "word_roman": "happy."
+    },
+    {
+      "word": "I",
+      "start": 22.16,
+      "end": 22.4,
+      "probability": 0.998,
+      "original_word": "I",
+      "word_roman": "I"
+    },
+    {
+      "word": "wasn't",
+      "start": 22.4,
+      "end": 22.78,
+      "probability": 0.997,
+      "original_word": "wasn't",
+      "word_roman": "wasn't"
+    },
+    {
+      "word": "surprised.",
+      "start": 22.78,
+      "end": 23.48,
+      "probability": 0.994,
+      "original_word": "surprised.",
+      "word_roman": "surprised."
+    },
+    {
+      "word": "She",
+      "start": 24.1,
+      "end": 24.38,
+      "probability": 0.995,
+      "original_word": "She",
+      "word_roman": "She"
+    },
+    {
+      "word": "had",
+      "start": 24.38,
+      "end": 24.58,
+      "probability": 0.997,
+      "original_word": "had",
+      "word_roman": "had"
+    },
+    {
+      "word": "the",
+      "start": 24.58,
+      "end": 24.88,
+      "probability": 0.997,
+      "original_word": "the",
+      "word_roman": "the"
+    },
+    {
+      "word": "timing",
+      "start": 24.88,
+      "end": 25.12,
+      "probability": 0.989,
+      "original_word": "timing",
+      "word_roman": "timing"
+    },
+    {
+      "word": "in",
+      "start": 25.12,
+      "end": 25.46,
+      "probability": 0.974,
+      "original_word": "in",
+      "word_roman": "in"
+    },
+    {
+      "word": "her",
+      "start": 25.46,
+      "end": 25.72,
+      "probability": 0.999,
+      "original_word": "her",
+      "word_roman": "her"
+    },
+    {
+      "word": "cards.",
+      "start": 25.72,
+      "end": 26.12,
+      "probability": 0.957,
+      "original_word": "cards.",
+      "word_roman": "cards."
+    },
+    {
+      "word": "When",
+      "start": 27.02,
+      "end": 27.66,
+      "probability": 0.87,
+      "original_word": "When",
+      "word_roman": "When"
+    },
+    {
+      "word": "you're",
+      "start": 27.66,
+      "end": 28.08,
+      "probability": 0.877,
+      "original_word": "you're",
+      "word_roman": "you're"
+    },
+    {
+      "word": "stuck",
+      "start": 28.08,
+      "end": 28.48,
+      "probability": 0.993,
+      "original_word": "stuck",
+      "word_roman": "stuck"
+    },
+    {
+      "word": "waiting,",
+      "start": 28.48,
+      "end": 29.24,
+      "probability": 0.915,
+      "original_word": "waiting,",
+      "word_roman": "waiting,"
+    },
+    {
+      "word": "you",
+      "start": 29.56,
+      "end": 29.64,
+      "probability": 0.972,
+      "original_word": "you",
+      "word_roman": "you"
+    },
+    {
+      "word": "don't",
+      "start": 29.64,
+      "end": 29.9,
+      "probability": 0.991,
+      "original_word": "don't",
+      "word_roman": "don't"
+    },
+    {
+      "word": "want",
+      "start": 29.9,
+      "end": 30.18,
+      "probability": 0.998,
+      "original_word": "want",
+      "word_roman": "want"
+    },
+    {
+      "word": "comfort,",
+      "start": 30.18,
+      "end": 30.56,
+      "probability": 0.986,
+      "original_word": "comfort,",
+      "word_roman": "comfort,"
+    },
+    {
+      "word": "you",
+      "start": 30.86,
+      "end": 30.9,
+      "probability": 0.982,
+      "original_word": "you",
+      "word_roman": "you"
+    },
+    {
+      "word": "want",
+      "start": 30.9,
+      "end": 31.24,
+      "probability": 0.992,
+      "original_word": "want",
+      "word_roman": "want"
+    },
+    {
+      "word": "a",
+      "start": 31.24,
+      "end": 31.5,
+      "probability": 0.994,
+      "original_word": "a",
+      "word_roman": "a"
+    },
+    {
+      "word": "date,",
+      "start": 31.5,
+      "end": 31.68,
+      "probability": 0.999,
+      "original_word": "date,",
+      "word_roman": "date,"
+    },
+    {
+      "word": "you",
+      "start": 31.88,
+      "end": 31.98,
+      "probability": 0.988,
+      "original_word": "you",
+      "word_roman": "you"
+    },
+    {
+      "word": "want",
+      "start": 31.98,
+      "end": 32.26,
+      "probability": 0.995,
+      "original_word": "want",
+      "word_roman": "want"
+    },
+    {
+      "word": "to",
+      "start": 32.26,
+      "end": 32.42,
+      "probability": 0.988,
+      "original_word": "to",
+      "word_roman": "to"
+    },
+    {
+      "word": "know",
+      "start": 32.42,
+      "end": 32.6,
+      "probability": 0.999,
+      "original_word": "know",
+      "word_roman": "know"
+    },
+    {
+      "word": "when.",
+      "start": 32.6,
+      "end": 33.02,
+      "probability": 0.901,
+      "original_word": "when.",
+      "word_roman": "when."
+    },
+    {
+      "word": "Ask",
+      "start": 34,
+      "end": 34.28,
+      "probability": 0.988,
+      "original_word": "Ask",
+      "word_roman": "Ask"
+    },
+    {
+      "word": "me",
+      "start": 34.28,
+      "end": 34.5,
+      "probability": 0.994,
+      "original_word": "me",
+      "word_roman": "me"
+    },
+    {
+      "word": "your",
+      "start": 34.5,
+      "end": 34.78,
+      "probability": 0.991,
+      "original_word": "your",
+      "word_roman": "your"
+    },
+    {
+      "word": "questions",
+      "start": 34.78,
+      "end": 35.36,
+      "probability": 0.979,
+      "original_word": "questions",
+      "word_roman": "questions"
+    },
+    {
+      "word": "on",
+      "start": 35.36,
+      "end": 35.88,
+      "probability": 0.948,
+      "original_word": "on",
+      "word_roman": "on"
+    },
+    {
+      "word": "AnytimeAstro.",
+      "start": 35.88,
+      "end": 37.02,
+      "probability": 0.646,
+      "original_word": "AnytimeAstro.",
+      "word_roman": "AnytimeAstro."
+    },
+    {
+      "word": "Your",
+      "start": 37.88,
+      "end": 38.28,
+      "probability": 0.985,
+      "original_word": "Your",
+      "word_roman": "Your"
+    },
+    {
+      "word": "first",
+      "start": 38.28,
+      "end": 38.6,
+      "probability": 0.976,
+      "original_word": "first",
+      "word_roman": "first"
+    },
+    {
+      "word": "chat",
+      "start": 38.6,
+      "end": 38.8,
+      "probability": 0.972,
+      "original_word": "chat",
+      "word_roman": "chat"
+    },
+    {
+      "word": "is",
+      "start": 38.8,
+      "end": 39.28,
+      "probability": 0.998,
+      "original_word": "is",
+      "word_roman": "is"
+    },
+    {
+      "word": "free.",
+      "start": 39.28,
+      "end": 39.68,
+      "probability": 0.928,
+      "original_word": "free.",
+      "word_roman": "free."
+    },
+    {
+      "word": "Is",
+      "start": 41.1,
+      "end": 41.34,
+      "probability": 0.968,
+      "original_word": "Is",
+      "word_roman": "Is"
+    },
+    {
+      "word": "he",
+      "start": 41.34,
+      "end": 41.56,
+      "probability": 0.988,
+      "original_word": "he",
+      "word_roman": "he"
+    },
+    {
+      "word": "coming",
+      "start": 41.56,
+      "end": 41.9,
+      "probability": 0.996,
+      "original_word": "coming",
+      "word_roman": "coming"
+    },
+    {
+      "word": "back?",
+      "start": 41.9,
+      "end": 42.3,
+      "probability": 0.999,
+      "original_word": "back?",
+      "word_roman": "back?"
+    },
+    {
+      "word": "Find",
+      "start": 42.5,
+      "end": 42.78,
+      "probability": 0.994,
+      "original_word": "Find",
+      "word_roman": "Find"
+    },
+    {
+      "word": "out",
+      "start": 42.78,
+      "end": 43.1,
+      "probability": 0.999,
+      "original_word": "out",
+      "word_roman": "out"
+    },
+    {
+      "word": "when.",
+      "start": 43.1,
+      "end": 43.38,
+      "probability": 0.99,
+      "original_word": "when.",
+      "word_roman": "when."
+    }
+  ],
+  "captions": [
+    {
+      "id": "cap_1796103317122_1",
+      "wordIndexes": [
+        0,
+        1,
+        2
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_2",
+      "wordIndexes": [
+        3,
+        4,
+        5
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_3",
+      "wordIndexes": [
+        6,
+        7,
+        8
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_4",
+      "wordIndexes": [
+        9,
+        10,
+        11
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_5",
+      "wordIndexes": [
+        12,
+        13
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_6",
+      "wordIndexes": [
+        14,
+        15,
+        16
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_7",
+      "wordIndexes": [
+        17,
+        18,
+        19
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_8",
+      "wordIndexes": [
+        20,
+        21,
+        22
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_9",
+      "wordIndexes": [
+        23,
+        24,
+        25
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_10",
+      "wordIndexes": [
+        26,
+        27
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_11",
+      "wordIndexes": [
+        28,
+        29,
+        30
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_12",
+      "wordIndexes": [
+        31,
+        32
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_13",
+      "wordIndexes": [
+        33,
+        34,
+        35
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_14",
+      "wordIndexes": [
+        36,
+        37,
+        38
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_15",
+      "wordIndexes": [
+        39,
+        40,
+        41
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_16",
+      "wordIndexes": [
+        42,
+        43
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_17",
+      "wordIndexes": [
+        44,
+        45,
+        46
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_18",
+      "wordIndexes": [
+        47
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_19",
+      "wordIndexes": [
+        48,
+        49,
+        50
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_20",
+      "wordIndexes": [
+        51,
+        52,
+        53
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_21",
+      "wordIndexes": [
+        54,
+        55,
+        56
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_22",
+      "wordIndexes": [
+        57
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_23",
+      "wordIndexes": [
+        58,
+        59,
+        60
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_24",
+      "wordIndexes": [
+        61,
+        62,
+        63
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_25",
+      "wordIndexes": [
+        64,
+        65,
+        66
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_26",
+      "wordIndexes": [
+        67
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_27",
+      "wordIndexes": [
+        68,
+        69,
+        70
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_28",
+      "wordIndexes": [
+        71,
+        72,
+        73
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_29",
+      "wordIndexes": [
+        74,
+        75,
+        76
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_30",
+      "wordIndexes": [
+        77,
+        78,
+        79
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_31",
+      "wordIndexes": [
+        80,
+        81,
+        82
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_32",
+      "wordIndexes": [
+        83,
+        84
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_33",
+      "wordIndexes": [
+        85,
+        86,
+        87
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_34",
+      "wordIndexes": [
+        88,
+        89,
+        90
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_35",
+      "wordIndexes": [
+        91,
+        92,
+        93
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_36",
+      "wordIndexes": [
+        94,
+        95
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_37",
+      "wordIndexes": [
+        96,
+        97,
+        98
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_38",
+      "wordIndexes": [
+        99
+      ],
+      "locked": false
+    },
+    {
+      "id": "cap_1796103317122_39",
+      "wordIndexes": [
+        100,
+        101,
+        102
+      ],
+      "locked": false
+    }
+  ],
+  "grouping": {
+    "maxWords": 3,
+    "breakSentence": true,
+    "breakPause": 0.5
+  },
+  "scriptMode": "devanagari",
+  "englishInLatin": true,
+  "captionStyle": {
+    "preset": "slide",
+    "fontFamily": "Myanmar Text",
+    "fontSizePercent": 4.5,
+    "textAlign": "center",
+    "position": "bottom",
+    "verticalOffset": 0,
+    "textColor": "#ff0000",
+    "highlightColor": "#ffffff",
+    "hasStroke": true,
+    "strokeColor": "#000000",
+    "strokeWidth": 2,
+    "backgroundBox": false,
+    "backgroundColor": "#000000",
+    "backgroundOpacity": 0.7,
+    "backgroundPadding": 12,
+    "borderRadius": 8,
+    "lineSpacing": 1.35,
+    "uppercase": false,
+    "animation": "typewriter",
+    "animationSpeed": "normal",
+    "scriptMode": "devanagari",
+    "posX": 50,
+    "posY": 82,
+    "bold": true,
+    "italic": false,
+    "stroke": true,
+    "useWordHighlight": false
+  },
+  "exportHistory": []
+}

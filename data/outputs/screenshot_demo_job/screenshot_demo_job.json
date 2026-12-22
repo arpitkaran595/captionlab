@@ -1,0 +1,104 @@
+{
+  "version": "1.0",
+  "metadata": {
+    "filename": "Citrine_Sample.mp4",
+    "duration": 50.08,
+    "model": "large-v3-turbo",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "language": "hi",
+    "total_words": 10
+  },
+  "words": [
+    {
+      "word": "बिजनेस",
+      "start": 0.3,
+      "end": 1,
+      "probability": 0.95
+    },
+    {
+      "word": "चल",
+      "start": 1,
+      "end": 1.3,
+      "probability": 0.98
+    },
+    {
+      "word": "रहा",
+      "start": 1.3,
+      "end": 1.6,
+      "probability": 0.99
+    },
+    {
+      "word": "था,",
+      "start": 1.6,
+      "end": 2,
+      "probability": 0.97
+    },
+    {
+      "word": "बट",
+      "start": 2.1,
+      "end": 2.5,
+      "probability": 0.85
+    },
+    {
+      "word": "प्रॉफिट",
+      "start": 2.5,
+      "end": 3.2,
+      "probability": 0.92
+    },
+    {
+      "word": "कम",
+      "start": 3.2,
+      "end": 3.6,
+      "probability": 0.45
+    },
+    {
+      "word": "था",
+      "start": 3.6,
+      "end": 4,
+      "probability": 0.99
+    },
+    {
+      "word": "और",
+      "start": 4.1,
+      "end": 4.5,
+      "probability": 0.98
+    },
+    {
+      "word": "खर्चे",
+      "start": 4.5,
+      "end": 5,
+      "probability": 0.96
+    }
+  ],
+  "captions": [
+    {
+      "id": "c1",
+      "wordIndexes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "locked": false
+    },
+    {
+      "id": "c2",
+      "wordIndexes": [
+        4,
+        5
+      ],
+      "locked": true
+    },
+    {
+      "id": "c3",
+      "wordIndexes": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "locked": false
+    }
+  ]
+}

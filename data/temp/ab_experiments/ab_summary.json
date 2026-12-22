@@ -1,0 +1,692 @@
+[
+  {
+    "exp_id": "A",
+    "name": "a) Current Default (turbo, condition_on_prev=False, relaxed VAD, gap recovery on)",
+    "elapsed_seconds": 39.89,
+    "pipeline_total": 38.56,
+    "timings": {
+      "model_load": 10.76,
+      "vad": 0.32,
+      "transcription": 27.48,
+      "gap_recovery": 0.0,
+      "sanitize": 0.0,
+      "total": 38.56
+    },
+    "gap_recovery_status": "Skipped (no gaps > 2.0s)",
+    "recovered_gaps_count": 0,
+    "word_count": 160,
+    "wer_pct": 17.61,
+    "wer_res": {
+      "wer": 0.1761006289308176,
+      "substitutions": [
+        [
+          "business",
+          "बिजनेस",
+          0.3
+        ],
+        [
+          "but",
+          "बट",
+          1.9
+        ],
+        [
+          "profit",
+          "प्रॉफिट",
+          2.38
+        ],
+        [
+          "wife",
+          "वाइफ",
+          9.26
+        ],
+        [
+          "ring",
+          "रिंग",
+          11.58
+        ],
+        [
+          "ज्यादा",
+          "जादा",
+          22.66
+        ],
+        [
+          "time",
+          "टाइम",
+          25.2
+        ],
+        [
+          "बाद",
+          "बात",
+          25.42
+        ],
+        [
+          "branch",
+          "ब्रांच",
+          29.82
+        ],
+        [
+          "होके",
+          "के",
+          32.92
+        ],
+        [
+          "ring",
+          "रिंग",
+          35.3
+        ],
+        [
+          "वजह",
+          "वजे",
+          35.62
+        ],
+        [
+          "ring",
+          "रिंग",
+          38.78
+        ],
+        [
+          "की",
+          "के",
+          39.02
+        ],
+        [
+          "वजह",
+          "वजे",
+          39.12
+        ],
+        [
+          "anytime",
+          "टाइम",
+          42.0
+        ],
+        [
+          "astro",
+          "आस्ट्रो",
+          42.2
+        ],
+        [
+          "astrologer",
+          "अस्ट्रोलोजर",
+          42.94
+        ],
+        [
+          "problem",
+          "प्रॉब्लम",
+          43.86
+        ],
+        [
+          "discuss",
+          "डिसकस",
+          44.2
+        ],
+        [
+          "यह",
+          "ये",
+          45.98
+        ],
+        [
+          "citrine",
+          "सिट्रीन",
+          46.14
+        ],
+        [
+          "suggest",
+          "सजेस्ट",
+          46.5
+        ],
+        [
+          "यह",
+          "ये",
+          48.4
+        ],
+        [
+          "ring",
+          "रिंग",
+          48.54
+        ]
+      ],
+      "deletions": [
+        [
+          "और",
+          28.74
+        ]
+      ],
+      "insertions": [
+        [
+          "हो",
+          32.68
+        ],
+        [
+          "एनी",
+          41.74
+        ]
+      ],
+      "ref_len": 159,
+      "hyp_len": 160
+    },
+    "metadata": {
+      "source_audio": "D:\\Documents\\ALL Tools\\CaptionLab\\data\\temp\\citrine_benchmark.wav",
+      "duration": 50.08,
+      "language": "hi",
+      "detected_language": "hi",
+      "language_probability": 1,
+      "model": "large-v3-turbo",
+      "device": "cuda",
+      "compute_type": "int8_float16",
+      "model_device_display": "turbo on GPU",
+      "device_reason": "VRAM sufficient (2.8 GB free)",
+      "elapsed_seconds": 38.56,
+      "timing_breakdown": {
+        "model_load": 10.76,
+        "vad": 0.32,
+        "transcription": 27.48,
+        "gap_recovery": 0.0,
+        "sanitize": 0.0,
+        "total": 38.56
+      },
+      "gap_recovery_status": "Skipped (no gaps > 2.0s)",
+      "total_words": 160,
+      "total_segments": 10,
+      "potential_gaps": [],
+      "recovered_gaps_count": 0,
+      "sanitized_ufffd_count": 0
+    },
+    "out_json": "D:\\Documents\\ALL Tools\\CaptionLab\\data\\temp\\ab_experiments\\citrine_exp_A.json"
+  },
+  {
+    "exp_id": "B",
+    "name": "b) condition_on_previous_text=True (relaxed VAD, gap recovery on)",
+    "elapsed_seconds": 31.98,
+    "pipeline_total": 31.41,
+    "timings": {
+      "model_load": 3.52,
+      "vad": 0.18,
+      "transcription": 20.52,
+      "gap_recovery": 7.19,
+      "sanitize": 0.0,
+      "total": 31.41
+    },
+    "gap_recovery_status": "Recovered 1 gap(s) across 1 window(s)",
+    "recovered_gaps_count": 1,
+    "word_count": 160,
+    "wer_pct": 15.09,
+    "wer_res": {
+      "wer": 0.1509433962264151,
+      "substitutions": [
+        [
+          "business",
+          "बिजनेस",
+          0.3
+        ],
+        [
+          "but",
+          "बट",
+          1.9
+        ],
+        [
+          "profit",
+          "प्रॉफिट",
+          2.38
+        ],
+        [
+          "wife",
+          "वाइफ",
+          9.26
+        ],
+        [
+          "ring",
+          "रिंग",
+          11.58
+        ],
+        [
+          "ज्यादा",
+          "जादा",
+          22.66
+        ],
+        [
+          "time",
+          "टाइम",
+          25.2
+        ],
+        [
+          "बाद",
+          "बात",
+          25.42
+        ],
+        [
+          "revenue",
+          "रेविन्यू",
+          26.18
+        ],
+        [
+          "branch",
+          "ब्रांच",
+          29.82
+        ],
+        [
+          "wife",
+          "वाइफ",
+          31.98
+        ],
+        [
+          "ring",
+          "रिंग",
+          35.3
+        ],
+        [
+          "वजह",
+          "वजे",
+          35.62
+        ],
+        [
+          "ring",
+          "रिंग",
+          38.78
+        ],
+        [
+          "की",
+          "के",
+          39.02
+        ],
+        [
+          "वजह",
+          "वजे",
+          39.14
+        ],
+        [
+          "यह",
+          "ये",
+          45.98
+        ],
+        [
+          "citrine",
+          "सिट्रीन",
+          46.14
+        ],
+        [
+          "suggest",
+          "सजेस्ट",
+          46.5
+        ],
+        [
+          "यह",
+          "ये",
+          48.4
+        ],
+        [
+          "ring",
+          "रिंग",
+          48.52
+        ]
+      ],
+      "deletions": [
+        [
+          "और",
+          28.6
+        ]
+      ],
+      "insertions": [
+        [
+          "ल",
+          30.6
+        ],
+        [
+          "थी",
+          44.76
+        ]
+      ],
+      "ref_len": 159,
+      "hyp_len": 160
+    },
+    "metadata": {
+      "source_audio": "D:\\Documents\\ALL Tools\\CaptionLab\\data\\temp\\citrine_benchmark.wav",
+      "duration": 50.08,
+      "language": "hi",
+      "detected_language": "hi",
+      "language_probability": 1,
+      "model": "large-v3-turbo",
+      "device": "cuda",
+      "compute_type": "int8_float16",
+      "model_device_display": "turbo on GPU",
+      "device_reason": "VRAM sufficient (2.8 GB free)",
+      "elapsed_seconds": 31.41,
+      "timing_breakdown": {
+        "model_load": 3.52,
+        "vad": 0.18,
+        "transcription": 20.52,
+        "gap_recovery": 7.19,
+        "sanitize": 0.0,
+        "total": 31.41
+      },
+      "gap_recovery_status": "Recovered 1 gap(s) across 1 window(s)",
+      "total_words": 160,
+      "total_segments": 3,
+      "potential_gaps": [],
+      "recovered_gaps_count": 1,
+      "sanitized_ufffd_count": 0
+    },
+    "out_json": "D:\\Documents\\ALL Tools\\CaptionLab\\data\\temp\\ab_experiments\\citrine_exp_B.json"
+  },
+  {
+    "exp_id": "C",
+    "name": "c) Current Default + Hinglish Initial Prompt",
+    "elapsed_seconds": 30.95,
+    "pipeline_total": 30.42,
+    "timings": {
+      "model_load": 3.78,
+      "vad": 0.18,
+      "transcription": 20.11,
+      "gap_recovery": 6.35,
+      "sanitize": 0.0,
+      "total": 30.42
+    },
+    "gap_recovery_status": "Recovered 1 gap(s) across 1 window(s)",
+    "recovered_gaps_count": 1,
+    "word_count": 160,
+    "wer_pct": 15.72,
+    "wer_res": {
+      "wer": 0.15723270440251572,
+      "substitutions": [
+        [
+          "but",
+          "बट",
+          1.78
+        ],
+        [
+          "चुपचाप",
+          "चाप",
+          10.1
+        ],
+        [
+          "ये",
+          "यह",
+          15.66
+        ],
+        [
+          "से",
+          "इससे",
+          16.82
+        ],
+        [
+          "ज्यादा",
+          "जादा",
+          22.66
+        ],
+        [
+          "time",
+          "टाइम",
+          25.2
+        ],
+        [
+          "बाद",
+          "बात",
+          25.42
+        ],
+        [
+          "branch",
+          "ब्रांच",
+          29.82
+        ],
+        [
+          "wife",
+          "वाइफ",
+          31.98
+        ],
+        [
+          "वजह",
+          "वजे",
+          35.64
+        ],
+        [
+          "की",
+          "के",
+          38.96
+        ],
+        [
+          "वजह",
+          "वजे",
+          39.14
+        ],
+        [
+          "यह",
+          "से",
+          46.24
+        ],
+        [
+          "citrine",
+          "क्रीन",
+          46.32
+        ],
+        [
+          "suggest",
+          "सजेस्ट",
+          46.5
+        ],
+        [
+          "से",
+          "तबसे",
+          48.06
+        ],
+        [
+          "यह",
+          "ये",
+          48.4
+        ],
+        [
+          "ring",
+          "रिंग",
+          48.56
+        ]
+      ],
+      "deletions": [
+        [
+          "इस",
+          16.82
+        ],
+        [
+          "और",
+          28.1
+        ],
+        [
+          "तब",
+          48.06
+        ]
+      ],
+      "insertions": [
+        [
+          "चुप",
+          9.78
+        ],
+        [
+          "ये",
+          34.66
+        ],
+        [
+          "ये",
+          45.98
+        ],
+        [
+          "स",
+          46.14
+        ]
+      ],
+      "ref_len": 159,
+      "hyp_len": 160
+    },
+    "metadata": {
+      "source_audio": "D:\\Documents\\ALL Tools\\CaptionLab\\data\\temp\\citrine_benchmark.wav",
+      "duration": 50.08,
+      "language": "hi",
+      "detected_language": "hi",
+      "language_probability": 1,
+      "model": "large-v3-turbo",
+      "device": "cuda",
+      "compute_type": "int8_float16",
+      "model_device_display": "turbo on GPU",
+      "device_reason": "VRAM sufficient (2.9 GB free)",
+      "elapsed_seconds": 30.42,
+      "timing_breakdown": {
+        "model_load": 3.78,
+        "vad": 0.18,
+        "transcription": 20.11,
+        "gap_recovery": 6.35,
+        "sanitize": 0.0,
+        "total": 30.42
+      },
+      "gap_recovery_status": "Recovered 1 gap(s) across 1 window(s)",
+      "total_words": 160,
+      "total_segments": 3,
+      "potential_gaps": [],
+      "recovered_gaps_count": 1,
+      "sanitized_ufffd_count": 1
+    },
+    "out_json": "D:\\Documents\\ALL Tools\\CaptionLab\\data\\temp\\ab_experiments\\citrine_exp_C.json"
+  },
+  {
+    "exp_id": "D",
+    "name": "d) B + C together (condition_on_prev=True + Hinglish Initial Prompt)",
+    "elapsed_seconds": 31.59,
+    "pipeline_total": 31.05,
+    "timings": {
+      "model_load": 3.7,
+      "vad": 0.19,
+      "transcription": 20.43,
+      "gap_recovery": 6.73,
+      "sanitize": 0.0,
+      "total": 31.05
+    },
+    "gap_recovery_status": "Recovered 1 gap(s) across 1 window(s)",
+    "recovered_gaps_count": 1,
+    "word_count": 160,
+    "wer_pct": 11.95,
+    "wer_res": {
+      "wer": 0.11949685534591195,
+      "substitutions": [
+        [
+          "but",
+          "बट",
+          1.78
+        ],
+        [
+          "चुपचाप",
+          "चाप",
+          10.1
+        ],
+        [
+          "ये",
+          "यह",
+          15.66
+        ],
+        [
+          "से",
+          "इससे",
+          16.82
+        ],
+        [
+          "ज्यादा",
+          "जादा",
+          22.66
+        ],
+        [
+          "time",
+          "टाइम",
+          25.2
+        ],
+        [
+          "बाद",
+          "बात",
+          25.42
+        ],
+        [
+          "branch",
+          "ब्रांच",
+          29.82
+        ],
+        [
+          "ring",
+          "रिंग",
+          35.3
+        ],
+        [
+          "वजह",
+          "वजे",
+          35.64
+        ],
+        [
+          "ring",
+          "रिंग",
+          38.78
+        ],
+        [
+          "की",
+          "के",
+          39.02
+        ],
+        [
+          "वजह",
+          "वजे",
+          39.14
+        ],
+        [
+          "यह",
+          "ये",
+          48.4
+        ]
+      ],
+      "deletions": [
+        [
+          "इस",
+          16.82
+        ],
+        [
+          "और",
+          28.1
+        ]
+      ],
+      "insertions": [
+        [
+          "चुप",
+          9.78
+        ],
+        [
+          "उ",
+          35.14
+        ],
+        [
+          "और",
+          47.32
+        ]
+      ],
+      "ref_len": 159,
+      "hyp_len": 160
+    },
+    "metadata": {
+      "source_audio": "D:\\Documents\\ALL Tools\\CaptionLab\\data\\temp\\citrine_benchmark.wav",
+      "duration": 50.08,
+      "language": "hi",
+      "detected_language": "hi",
+      "language_probability": 1,
+      "model": "large-v3-turbo",
+      "device": "cuda",
+      "compute_type": "int8_float16",
+      "model_device_display": "turbo on GPU",
+      "device_reason": "VRAM sufficient (2.9 GB free)",
+      "elapsed_seconds": 31.05,
+      "timing_breakdown": {
+        "model_load": 3.7,
+        "vad": 0.19,
+        "transcription": 20.43,
+        "gap_recovery": 6.73,
+        "sanitize": 0.0,
+        "total": 31.05
+      },
+      "gap_recovery_status": "Recovered 1 gap(s) across 1 window(s)",
+      "total_words": 160,
+      "total_segments": 3,
+      "potential_gaps": [],
+      "recovered_gaps_count": 1,
+      "sanitized_ufffd_count": 1
+    },
+    "out_json": "D:\\Documents\\ALL Tools\\CaptionLab\\data\\temp\\ab_experiments\\citrine_exp_D.json"
+  }
+]

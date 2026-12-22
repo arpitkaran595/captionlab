@@ -1,0 +1,1979 @@
+{
+  "version": "1.0",
+  "metadata": {
+    "source_audio": "D:\\Documents\\ALL Tools\\CaptionLab\\data\\temp\\038b71e2-a504-4b11-9163-6b416afba4a3.wav",
+    "duration": 50.08,
+    "language": "hi",
+    "detected_language": "hi",
+    "language_probability": 1,
+    "model": "large-v3-turbo",
+    "device": "cpu",
+    "compute_type": "int8",
+    "elapsed_seconds": 38.3,
+    "total_words": 157,
+    "total_segments": 7,
+    "potential_gaps": [],
+    "recovered_gaps_count": 0,
+    "sanitized_ufffd_count": 1,
+    "width": 1080,
+    "height": 1920,
+    "fps": 24,
+    "rotation": 0,
+    "video": {
+      "rawWidth": 1080,
+      "rawHeight": 1920,
+      "rotation": 0,
+      "sar": 1,
+      "sampleAspectRatio": "1:1",
+      "fps": 24,
+      "effectiveWidth": 1080,
+      "effectiveHeight": 1920,
+      "isPortrait": true,
+      "aspectRatio": 0.563
+    }
+  },
+  "words": [
+    {
+      "word": "बिजनेस",
+      "start": 0.3,
+      "end": 1,
+      "probability": 0.89
+    },
+    {
+      "word": "चल",
+      "start": 1,
+      "end": 1.22,
+      "probability": 0.998
+    },
+    {
+      "word": "तो",
+      "start": 1.22,
+      "end": 1.36,
+      "probability": 0.978
+    },
+    {
+      "word": "रहा",
+      "start": 1.36,
+      "end": 1.6,
+      "probability": 0.996
+    },
+    {
+      "word": "था,",
+      "start": 1.6,
+      "end": 1.78,
+      "probability": 0.999
+    },
+    {
+      "word": "बट",
+      "start": 1.9,
+      "end": 2.28,
+      "probability": 0.953
+    },
+    {
+      "word": "प्रॉफिट",
+      "start": 2.28,
+      "end": 2.64,
+      "probability": 0.925
+    },
+    {
+      "word": "के",
+      "start": 2.64,
+      "end": 2.78,
+      "probability": 0.996
+    },
+    {
+      "word": "नाम",
+      "start": 2.78,
+      "end": 2.94,
+      "probability": 0.992
+    },
+    {
+      "word": "पे",
+      "start": 2.94,
+      "end": 3.06,
+      "probability": 0.947
+    },
+    {
+      "word": "कुछ",
+      "start": 3.06,
+      "end": 3.22,
+      "probability": 0.993
+    },
+    {
+      "word": "खास",
+      "start": 3.22,
+      "end": 3.54,
+      "probability": 0.993
+    },
+    {
+      "word": "नहीं",
+      "start": 3.54,
+      "end": 3.74,
+      "probability": 0.998
+    },
+    {
+      "word": "हो",
+      "start": 3.74,
+      "end": 3.86,
+      "probability": 0.995
+    },
+    {
+      "word": "रहा",
+      "start": 3.86,
+      "end": 4,
+      "probability": 0.989
+    },
+    {
+      "word": "था,",
+      "start": 4,
+      "end": 4.2,
+      "probability": 0.999
+    },
+    {
+      "word": "और",
+      "start": 4.32,
+      "end": 4.94,
+      "probability": 0.993
+    },
+    {
+      "word": "हर",
+      "start": 4.94,
+      "end": 5.18,
+      "probability": 0.997
+    },
+    {
+      "word": "महीने",
+      "start": 5.18,
+      "end": 5.5,
+      "probability": 0.965
+    },
+    {
+      "word": "बस",
+      "start": 5.5,
+      "end": 5.7,
+      "probability": 0.996
+    },
+    {
+      "word": "expenses",
+      "start": 5.7,
+      "end": 6.06,
+      "probability": 0.864
+    },
+    {
+      "word": "निकाल",
+      "start": 6.06,
+      "end": 6.56,
+      "probability": 0.995
+    },
+    {
+      "word": "के",
+      "start": 6.56,
+      "end": 6.72,
+      "probability": 0.734
+    },
+    {
+      "word": "बराबर",
+      "start": 6.72,
+      "end": 7.08,
+      "probability": 0.995
+    },
+    {
+      "word": "रह",
+      "start": 7.08,
+      "end": 7.28,
+      "probability": 0.999
+    },
+    {
+      "word": "जाता",
+      "start": 7.28,
+      "end": 7.56,
+      "probability": 0.989
+    },
+    {
+      "word": "था,",
+      "start": 7.56,
+      "end": 7.76,
+      "probability": 0.999
+    },
+    {
+      "word": "एक",
+      "start": 7.98,
+      "end": 8.7,
+      "probability": 0.997
+    },
+    {
+      "word": "सुबह",
+      "start": 8.7,
+      "end": 8.92,
+      "probability": 0.855
+    },
+    {
+      "word": "मेरी",
+      "start": 8.92,
+      "end": 9.24,
+      "probability": 0.989
+    },
+    {
+      "word": "wife",
+      "start": 9.24,
+      "end": 9.46,
+      "probability": 0.751
+    },
+    {
+      "word": "ने",
+      "start": 9.46,
+      "end": 9.78,
+      "probability": 0.997
+    },
+    {
+      "word": "चुपछाप",
+      "start": 9.78,
+      "end": 10.46,
+      "probability": 0.88
+    },
+    {
+      "word": "एक",
+      "start": 10.46,
+      "end": 11.58,
+      "probability": 0.982
+    },
+    {
+      "word": "ring",
+      "start": 11.58,
+      "end": 11.72,
+      "probability": 0.904
+    },
+    {
+      "word": "मेरी",
+      "start": 11.72,
+      "end": 12,
+      "probability": 0.994
+    },
+    {
+      "word": "तरफ",
+      "start": 12,
+      "end": 12.18,
+      "probability": 0.98
+    },
+    {
+      "word": "बढ़ा",
+      "start": 12.18,
+      "end": 12.46,
+      "probability": 0.994
+    },
+    {
+      "word": "दी,",
+      "start": 12.46,
+      "end": 12.62,
+      "probability": 0.991
+    },
+    {
+      "word": "बोला",
+      "start": 13.12,
+      "end": 13.7,
+      "probability": 0.979
+    },
+    {
+      "word": "बस",
+      "start": 13.7,
+      "end": 13.88,
+      "probability": 0.993
+    },
+    {
+      "word": "पहन",
+      "start": 13.88,
+      "end": 14.16,
+      "probability": 0.981
+    },
+    {
+      "word": "लो,",
+      "start": 14.16,
+      "end": 14.34,
+      "probability": 0.979
+    },
+    {
+      "word": "मैंने",
+      "start": 14.72,
+      "end": 15.02,
+      "probability": 0.993
+    },
+    {
+      "word": "पूछा",
+      "start": 15.02,
+      "end": 15.26,
+      "probability": 0.96
+    },
+    {
+      "word": "क्या",
+      "start": 15.26,
+      "end": 15.5,
+      "probability": 0.987
+    },
+    {
+      "word": "है",
+      "start": 15.5,
+      "end": 15.66,
+      "probability": 0.941
+    },
+    {
+      "word": "ये,",
+      "start": 15.66,
+      "end": 15.82,
+      "probability": 0.836
+    },
+    {
+      "word": "क्या",
+      "start": 16.08,
+      "end": 16.56,
+      "probability": 0.99
+    },
+    {
+      "word": "होगा",
+      "start": 16.56,
+      "end": 16.82,
+      "probability": 0.998
+    },
+    {
+      "word": "इससे",
+      "start": 16.82,
+      "end": 17.1,
+      "probability": 0.902
+    },
+    {
+      "word": "लेकिन,",
+      "start": 17.1,
+      "end": 17.4,
+      "probability": 0.947
+    },
+    {
+      "word": "उसने",
+      "start": 17.76,
+      "end": 17.98,
+      "probability": 0.995
+    },
+    {
+      "word": "कुछ",
+      "start": 17.98,
+      "end": 18.16,
+      "probability": 0.999
+    },
+    {
+      "word": "नहीं",
+      "start": 18.16,
+      "end": 18.3,
+      "probability": 0.991
+    },
+    {
+      "word": "बताया,",
+      "start": 18.3,
+      "end": 18.64,
+      "probability": 0.996
+    },
+    {
+      "word": "बस",
+      "start": 18.7,
+      "end": 18.84,
+      "probability": 0.997
+    },
+    {
+      "word": "इतना",
+      "start": 18.84,
+      "end": 19.1,
+      "probability": 0.998
+    },
+    {
+      "word": "कहा,",
+      "start": 19.1,
+      "end": 19.36,
+      "probability": 0.995
+    },
+    {
+      "word": "अभी",
+      "start": 19.76,
+      "end": 20,
+      "probability": 0.995
+    },
+    {
+      "word": "पहन",
+      "start": 20,
+      "end": 20.26,
+      "probability": 0.988
+    },
+    {
+      "word": "लो,",
+      "start": 20.26,
+      "end": 20.42,
+      "probability": 0.896
+    },
+    {
+      "word": "बाद",
+      "start": 20.5,
+      "end": 20.68,
+      "probability": 0.99
+    },
+    {
+      "word": "में",
+      "start": 20.68,
+      "end": 20.78,
+      "probability": 0.998
+    },
+    {
+      "word": "बताऊंगी।",
+      "start": 20.78,
+      "end": 21.7,
+      "probability": 0.9
+    },
+    {
+      "word": "तो",
+      "start": 21.7,
+      "end": 22.02,
+      "probability": 0.993
+    },
+    {
+      "word": "फिर",
+      "start": 22.02,
+      "end": 22.3,
+      "probability": 0.98
+    },
+    {
+      "word": "मैंने",
+      "start": 22.3,
+      "end": 22.5,
+      "probability": 0.968
+    },
+    {
+      "word": "भी",
+      "start": 22.5,
+      "end": 22.66,
+      "probability": 0.994
+    },
+    {
+      "word": "जादा",
+      "start": 22.66,
+      "end": 22.9,
+      "probability": 0.896
+    },
+    {
+      "word": "सवाल",
+      "start": 22.9,
+      "end": 23.22,
+      "probability": 0.997
+    },
+    {
+      "word": "नहीं",
+      "start": 23.22,
+      "end": 23.4,
+      "probability": 0.994
+    },
+    {
+      "word": "किया",
+      "start": 23.4,
+      "end": 23.6,
+      "probability": 0.997
+    },
+    {
+      "word": "और",
+      "start": 23.6,
+      "end": 23.84,
+      "probability": 0.854
+    },
+    {
+      "word": "पहन",
+      "start": 23.84,
+      "end": 24.1,
+      "probability": 0.999
+    },
+    {
+      "word": "लिया।",
+      "start": 24.1,
+      "end": 24.88,
+      "probability": 0.996
+    },
+    {
+      "word": "कुछ",
+      "start": 24.88,
+      "end": 25.2,
+      "probability": 0.989
+    },
+    {
+      "word": "टाइम",
+      "start": 25.2,
+      "end": 25.42,
+      "probability": 0.976
+    },
+    {
+      "word": "बात",
+      "start": 25.42,
+      "end": 25.64,
+      "probability": 0.987
+    },
+    {
+      "word": "देखा",
+      "start": 25.64,
+      "end": 25.94,
+      "probability": 0.998
+    },
+    {
+      "word": "कि",
+      "start": 25.94,
+      "end": 26.16,
+      "probability": 0.933
+    },
+    {
+      "word": "revenue",
+      "start": 26.16,
+      "end": 26.46,
+      "probability": 0.58
+    },
+    {
+      "word": "धीरे",
+      "start": 26.46,
+      "end": 27,
+      "probability": 0.992
+    },
+    {
+      "word": "-धीरे",
+      "start": 27,
+      "end": 27.26,
+      "probability": 0.93
+    },
+    {
+      "word": "बढ़ने",
+      "start": 27.26,
+      "end": 27.62,
+      "probability": 0.997
+    },
+    {
+      "word": "लगा",
+      "start": 27.62,
+      "end": 27.9,
+      "probability": 0.999
+    },
+    {
+      "word": "था।",
+      "start": 27.9,
+      "end": 28.56,
+      "probability": 0.977
+    },
+    {
+      "word": "और",
+      "start": 28.56,
+      "end": 29.22,
+      "probability": 0.994
+    },
+    {
+      "word": "मैंने",
+      "start": 29.22,
+      "end": 29.5,
+      "probability": 0.997
+    },
+    {
+      "word": "एक",
+      "start": 29.5,
+      "end": 29.62,
+      "probability": 0.999
+    },
+    {
+      "word": "नई",
+      "start": 29.62,
+      "end": 29.82,
+      "probability": 0.992
+    },
+    {
+      "word": "ब्रांच",
+      "start": 29.82,
+      "end": 30.16,
+      "probability": 0.975
+    },
+    {
+      "word": "भी",
+      "start": 30.16,
+      "end": 30.32,
+      "probability": 0.998
+    },
+    {
+      "word": "खोल",
+      "start": 30.32,
+      "end": 30.6,
+      "probability": 0.982
+    },
+    {
+      "word": "ली।",
+      "start": 30.6,
+      "end": 30.98,
+      "probability": 0.994
+    },
+    {
+      "word": "जब",
+      "start": 30.98,
+      "end": 31.42,
+      "probability": 0.987
+    },
+    {
+      "word": "मैंने",
+      "start": 31.42,
+      "end": 31.66,
+      "probability": 0.985
+    },
+    {
+      "word": "ये",
+      "start": 31.66,
+      "end": 31.8,
+      "probability": 0.956
+    },
+    {
+      "word": "बात",
+      "start": 31.8,
+      "end": 31.98,
+      "probability": 0.996
+    },
+    {
+      "word": "वाइफ",
+      "start": 31.98,
+      "end": 32.24,
+      "probability": 0.931
+    },
+    {
+      "word": "को",
+      "start": 32.24,
+      "end": 32.36,
+      "probability": 0.993
+    },
+    {
+      "word": "excited",
+      "start": 32.36,
+      "end": 32.68,
+      "probability": 0.854
+    },
+    {
+      "word": "होके",
+      "start": 32.68,
+      "end": 33.02,
+      "probability": 0.921
+    },
+    {
+      "word": "बताई",
+      "start": 33.02,
+      "end": 33.34,
+      "probability": 0.996
+    },
+    {
+      "word": "तब",
+      "start": 33.34,
+      "end": 34.12,
+      "probability": 0.914
+    },
+    {
+      "word": "उसने",
+      "start": 34.12,
+      "end": 34.38,
+      "probability": 0.996
+    },
+    {
+      "word": "बोला",
+      "start": 34.38,
+      "end": 34.66,
+      "probability": 0.995
+    },
+    {
+      "word": "ये",
+      "start": 34.66,
+      "end": 34.94,
+      "probability": 0.967
+    },
+    {
+      "word": "सब",
+      "start": 34.94,
+      "end": 35.14,
+      "probability": 0.994
+    },
+    {
+      "word": "उस",
+      "start": 35.14,
+      "end": 35.3,
+      "probability": 0.996
+    },
+    {
+      "word": "रिंग",
+      "start": 35.3,
+      "end": 35.52,
+      "probability": 0.961
+    },
+    {
+      "word": "की",
+      "start": 35.52,
+      "end": 35.62,
+      "probability": 0.996
+    },
+    {
+      "word": "वज़े",
+      "start": 35.62,
+      "end": 35.86,
+      "probability": 0.952
+    },
+    {
+      "word": "से",
+      "start": 35.86,
+      "end": 35.98,
+      "probability": 0.963
+    },
+    {
+      "word": "हुआ",
+      "start": 35.98,
+      "end": 36.2,
+      "probability": 0.992
+    },
+    {
+      "word": "तो",
+      "start": 36.2,
+      "end": 37.1,
+      "probability": 0.875
+    },
+    {
+      "word": "मैंने",
+      "start": 37.1,
+      "end": 37.34,
+      "probability": 0.995
+    },
+    {
+      "word": "उसे",
+      "start": 37.34,
+      "end": 37.54,
+      "probability": 0.991
+    },
+    {
+      "word": "बोला",
+      "start": 37.54,
+      "end": 37.86,
+      "probability": 0.999
+    },
+    {
+      "word": "इस",
+      "start": 37.86,
+      "end": 38.78,
+      "probability": 0.992
+    },
+    {
+      "word": "रिंग",
+      "start": 38.78,
+      "end": 39.02,
+      "probability": 0.999
+    },
+    {
+      "word": "के",
+      "start": 39.02,
+      "end": 39.14,
+      "probability": 0.945
+    },
+    {
+      "word": "वज़े",
+      "start": 39.14,
+      "end": 39.38,
+      "probability": 0.997
+    },
+    {
+      "word": "से",
+      "start": 39.38,
+      "end": 39.58,
+      "probability": 0.998
+    },
+    {
+      "word": "और",
+      "start": 39.58,
+      "end": 39.92,
+      "probability": 0.997
+    },
+    {
+      "word": "वो",
+      "start": 39.92,
+      "end": 40.08,
+      "probability": 0.986
+    },
+    {
+      "word": "कैसे",
+      "start": 40.08,
+      "end": 40.4,
+      "probability": 0.998
+    },
+    {
+      "word": "तो",
+      "start": 40.4,
+      "end": 40.9,
+      "probability": 0.949
+    },
+    {
+      "word": "पता",
+      "start": 40.9,
+      "end": 41.18,
+      "probability": 0.982
+    },
+    {
+      "word": "चला",
+      "start": 41.18,
+      "end": 41.4,
+      "probability": 0.978
+    },
+    {
+      "word": "उसने",
+      "start": 41.4,
+      "end": 41.72,
+      "probability": 0.997
+    },
+    {
+      "word": "anytime",
+      "start": 41.72,
+      "end": 42.04,
+      "probability": 0.639
+    },
+    {
+      "word": "एस्ट्रो",
+      "start": 42.04,
+      "end": 42.56,
+      "probability": 0.843
+    },
+    {
+      "word": "पे",
+      "start": 42.56,
+      "end": 42.7,
+      "probability": 0.922
+    },
+    {
+      "word": "एक",
+      "start": 42.7,
+      "end": 42.92,
+      "probability": 0.999
+    },
+    {
+      "word": "astrologer",
+      "start": 42.92,
+      "end": 43.5,
+      "probability": 0.929
+    },
+    {
+      "word": "से",
+      "start": 43.5,
+      "end": 43.64,
+      "probability": 0.999
+    },
+    {
+      "word": "मेरी",
+      "start": 43.64,
+      "end": 43.86,
+      "probability": 0.997
+    },
+    {
+      "word": "problem",
+      "start": 43.86,
+      "end": 44.1,
+      "probability": 0.952
+    },
+    {
+      "word": "discuss",
+      "start": 44.1,
+      "end": 44.42,
+      "probability": 0.678
+    },
+    {
+      "word": "की",
+      "start": 44.42,
+      "end": 44.76,
+      "probability": 0.997
+    },
+    {
+      "word": "थी",
+      "start": 44.76,
+      "end": 44.92,
+      "probability": 0.996
+    },
+    {
+      "word": "उन्होंने",
+      "start": 44.92,
+      "end": 45.84,
+      "probability": 0.988
+    },
+    {
+      "word": "ही",
+      "start": 45.84,
+      "end": 45.98,
+      "probability": 0.978
+    },
+    {
+      "word": "ये",
+      "start": 45.98,
+      "end": 46.14,
+      "probability": 0.987
+    },
+    {
+      "word": "सिट्रीन",
+      "start": 46.14,
+      "end": 46.5,
+      "probability": 0.893
+    },
+    {
+      "word": "सजेस्ट",
+      "start": 46.5,
+      "end": 46.88,
+      "probability": 0.947
+    },
+    {
+      "word": "किया",
+      "start": 46.88,
+      "end": 47.14,
+      "probability": 0.997
+    },
+    {
+      "word": "था",
+      "start": 47.14,
+      "end": 47.34,
+      "probability": 0.998
+    },
+    {
+      "word": "और",
+      "start": 47.34,
+      "end": 48.06,
+      "probability": 0.997
+    },
+    {
+      "word": "तब",
+      "start": 48.06,
+      "end": 48.26,
+      "probability": 0.994
+    },
+    {
+      "word": "से",
+      "start": 48.26,
+      "end": 48.4,
+      "probability": 0.84
+    },
+    {
+      "word": "य",
+      "start": 48.4,
+      "end": 48.56,
+      "probability": 0.995
+    },
+    {
+      "word": "मेरे",
+      "start": 48.56,
+      "end": 48.98,
+      "probability": 0.767
+    },
+    {
+      "word": "साथ",
+      "start": 48.98,
+      "end": 49.22,
+      "probability": 0.992
+    },
+    {
+      "word": "ही",
+      "start": 49.22,
+      "end": 49.38,
+      "probability": 0.984
+    },
+    {
+      "word": "है",
+      "start": 49.38,
+      "end": 49.44,
+      "probability": 0.96
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.3,
+      "end": 17.76,
+      "text": "बिजनेस चल तो रहा था, बट प्रॉफिट के नाम पे कुछ खास नहीं हो रहा था, और हर महीने बस expenses निकाल के बराबर रह जाता था, एक सुबह मेरी wife ने चुपछाप एक ring मेरी तरफ बढ़ा दी, बोला बस पहन लो, मैंने पूछा क्या है ये, क्या होगा इससे लेकिन,",
+      "words": [
+        {
+          "word": "बिजनेस",
+          "start": 0.3,
+          "end": 1,
+          "probability": 0.89
+        },
+        {
+          "word": "चल",
+          "start": 1,
+          "end": 1.22,
+          "probability": 0.998
+        },
+        {
+          "word": "तो",
+          "start": 1.22,
+          "end": 1.36,
+          "probability": 0.978
+        },
+        {
+          "word": "रहा",
+          "start": 1.36,
+          "end": 1.6,
+          "probability": 0.996
+        },
+        {
+          "word": "था,",
+          "start": 1.6,
+          "end": 1.78,
+          "probability": 0.999
+        },
+        {
+          "word": "बट",
+          "start": 1.9,
+          "end": 2.28,
+          "probability": 0.953
+        },
+        {
+          "word": "प्रॉफिट",
+          "start": 2.28,
+          "end": 2.64,
+          "probability": 0.925
+        },
+        {
+          "word": "के",
+          "start": 2.64,
+          "end": 2.78,
+          "probability": 0.996
+        },
+        {
+          "word": "नाम",
+          "start": 2.78,
+          "end": 2.94,
+          "probability": 0.992
+        },
+        {
+          "word": "पे",
+          "start": 2.94,
+          "end": 3.06,
+          "probability": 0.947
+        },
+        {
+          "word": "कुछ",
+          "start": 3.06,
+          "end": 3.22,
+          "probability": 0.993
+        },
+        {
+          "word": "खास",
+          "start": 3.22,
+          "end": 3.54,
+          "probability": 0.993
+        },
+        {
+          "word": "नहीं",
+          "start": 3.54,
+          "end": 3.74,
+          "probability": 0.998
+        },
+        {
+          "word": "हो",
+          "start": 3.74,
+          "end": 3.86,
+          "probability": 0.995
+        },
+        {
+          "word": "रहा",
+          "start": 3.86,
+          "end": 4,
+          "probability": 0.989
+        },
+        {
+          "word": "था,",
+          "start": 4,
+          "end": 4.2,
+          "probability": 0.999
+        },
+        {
+          "word": "और",
+          "start": 4.32,
+          "end": 4.94,
+          "probability": 0.993
+        },
+        {
+          "word": "हर",
+          "start": 4.94,
+          "end": 5.18,
+          "probability": 0.997
+        },
+        {
+          "word": "महीने",
+          "start": 5.18,
+          "end": 5.5,
+          "probability": 0.965
+        },
+        {
+          "word": "बस",
+          "start": 5.5,
+          "end": 5.7,
+          "probability": 0.996
+        },
+        {
+          "word": "expenses",
+          "start": 5.7,
+          "end": 6.06,
+          "probability": 0.864
+        },
+        {
+          "word": "निकाल",
+          "start": 6.06,
+          "end": 6.56,
+          "probability": 0.995
+        },
+        {
+          "word": "के",
+          "start": 6.56,
+          "end": 6.72,
+          "probability": 0.734
+        },
+        {
+          "word": "बराबर",
+          "start": 6.72,
+          "end": 7.08,
+          "probability": 0.995
+        },
+        {
+          "word": "रह",
+          "start": 7.08,
+          "end": 7.28,
+          "probability": 0.999
+        },
+        {
+          "word": "जाता",
+          "start": 7.28,
+          "end": 7.56,
+          "probability": 0.989
+        },
+        {
+          "word": "था,",
+          "start": 7.56,
+          "end": 7.76,
+          "probability": 0.999
+        },
+        {
+          "word": "एक",
+          "start": 7.98,
+          "end": 8.7,
+          "probability": 0.997
+        },
+        {
+          "word": "सुबह",
+          "start": 8.7,
+          "end": 8.92,
+          "probability": 0.855
+        },
+        {
+          "word": "मेरी",
+          "start": 8.92,
+          "end": 9.24,
+          "probability": 0.989
+        },
+        {
+          "word": "wife",
+          "start": 9.24,
+          "end": 9.46,
+          "probability": 0.751
+        },
+        {
+          "word": "ने",
+          "start": 9.46,
+          "end": 9.78,
+          "probability": 0.997
+        },
+        {
+          "word": "चुपछाप",
+          "start": 9.78,
+          "end": 10.46,
+          "probability": 0.88
+        },
+        {
+          "word": "एक",
+          "start": 10.46,
+          "end": 11.58,
+          "probability": 0.982
+        },
+        {
+          "word": "ring",
+          "start": 11.58,
+          "end": 11.72,
+          "probability": 0.904
+        },
+        {
+          "word": "मेरी",
+          "start": 11.72,
+          "end": 12,
+          "probability": 0.994
+        },
+        {
+          "word": "तरफ",
+          "start": 12,
+          "end": 12.18,
+          "probability": 0.98
+        },
+        {
+          "word": "बढ़ा",
+          "start": 12.18,
+          "end": 12.46,
+          "probability": 0.994
+        },
+        {
+          "word": "दी,",
+          "start": 12.46,
+          "end": 12.62,
+          "probability": 0.991
+        },
+        {
+          "word": "बोला",
+          "start": 13.12,
+          "end": 13.7,
+          "probability": 0.979
+        },
+        {
+          "word": "बस",
+          "start": 13.7,
+          "end": 13.88,
+          "probability": 0.993
+        },
+        {
+          "word": "पहन",
+          "start": 13.88,
+          "end": 14.16,
+          "probability": 0.981
+        },
+        {
+          "word": "लो,",
+          "start": 14.16,
+          "end": 14.34,
+          "probability": 0.979
+        },
+        {
+          "word": "मैंने",
+          "start": 14.72,
+          "end": 15.02,
+          "probability": 0.993
+        },
+        {
+          "word": "पूछा",
+          "start": 15.02,
+          "end": 15.26,
+          "probability": 0.96
+        },
+        {
+          "word": "क्या",
+          "start": 15.26,
+          "end": 15.5,
+          "probability": 0.987
+        },
+        {
+          "word": "है",
+          "start": 15.5,
+          "end": 15.66,
+          "probability": 0.941
+        },
+        {
+          "word": "ये,",
+          "start": 15.66,
+          "end": 15.82,
+          "probability": 0.836
+        },
+        {
+          "word": "क्या",
+          "start": 16.08,
+          "end": 16.56,
+          "probability": 0.99
+        },
+        {
+          "word": "होगा",
+          "start": 16.56,
+          "end": 16.82,
+          "probability": 0.998
+        },
+        {
+          "word": "इससे",
+          "start": 16.82,
+          "end": 17.1,
+          "probability": 0.902
+        },
+        {
+          "word": "लेकिन,",
+          "start": 17.1,
+          "end": 17.4,
+          "probability": 0.947
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 17.76,
+      "end": 21.7,
+      "text": "उसने कुछ नहीं बताया, बस इतना कहा, अभी पहन लो, बाद में बताऊंगी।",
+      "words": [
+        {
+          "word": "उसने",
+          "start": 17.76,
+          "end": 17.98,
+          "probability": 0.995
+        },
+        {
+          "word": "कुछ",
+          "start": 17.98,
+          "end": 18.16,
+          "probability": 0.999
+        },
+        {
+          "word": "नहीं",
+          "start": 18.16,
+          "end": 18.3,
+          "probability": 0.991
+        },
+        {
+          "word": "बताया,",
+          "start": 18.3,
+          "end": 18.64,
+          "probability": 0.996
+        },
+        {
+          "word": "बस",
+          "start": 18.7,
+          "end": 18.84,
+          "probability": 0.997
+        },
+        {
+          "word": "इतना",
+          "start": 18.84,
+          "end": 19.1,
+          "probability": 0.998
+        },
+        {
+          "word": "कहा,",
+          "start": 19.1,
+          "end": 19.36,
+          "probability": 0.995
+        },
+        {
+          "word": "अभी",
+          "start": 19.76,
+          "end": 20,
+          "probability": 0.995
+        },
+        {
+          "word": "पहन",
+          "start": 20,
+          "end": 20.26,
+          "probability": 0.988
+        },
+        {
+          "word": "लो,",
+          "start": 20.26,
+          "end": 20.42,
+          "probability": 0.896
+        },
+        {
+          "word": "बाद",
+          "start": 20.5,
+          "end": 20.68,
+          "probability": 0.99
+        },
+        {
+          "word": "में",
+          "start": 20.68,
+          "end": 20.78,
+          "probability": 0.998
+        },
+        {
+          "word": "बताऊंगी।",
+          "start": 20.78,
+          "end": 21.7,
+          "probability": 0.9
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 21.7,
+      "end": 24.88,
+      "text": "तो फिर मैंने भी जादा सवाल नहीं किया और पहन लिया।",
+      "words": [
+        {
+          "word": "तो",
+          "start": 21.7,
+          "end": 22.02,
+          "probability": 0.993
+        },
+        {
+          "word": "फिर",
+          "start": 22.02,
+          "end": 22.3,
+          "probability": 0.98
+        },
+        {
+          "word": "मैंने",
+          "start": 22.3,
+          "end": 22.5,
+          "probability": 0.968
+        },
+        {
+          "word": "भी",
+          "start": 22.5,
+          "end": 22.66,
+          "probability": 0.994
+        },
+        {
+          "word": "जादा",
+          "start": 22.66,
+          "end": 22.9,
+          "probability": 0.896
+        },
+        {
+          "word": "सवाल",
+          "start": 22.9,
+          "end": 23.22,
+          "probability": 0.997
+        },
+        {
+          "word": "नहीं",
+          "start": 23.22,
+          "end": 23.4,
+          "probability": 0.994
+        },
+        {
+          "word": "किया",
+          "start": 23.4,
+          "end": 23.6,
+          "probability": 0.997
+        },
+        {
+          "word": "और",
+          "start": 23.6,
+          "end": 23.84,
+          "probability": 0.854
+        },
+        {
+          "word": "पहन",
+          "start": 23.84,
+          "end": 24.1,
+          "probability": 0.999
+        },
+        {
+          "word": "लिया।",
+          "start": 24.1,
+          "end": 24.88,
+          "probability": 0.996
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 24.88,
+      "end": 28.56,
+      "text": "कुछ टाइम बात देखा कि revenue धीरे-धीरे बढ़ने लगा था।",
+      "words": [
+        {
+          "word": "कुछ",
+          "start": 24.88,
+          "end": 25.2,
+          "probability": 0.989
+        },
+        {
+          "word": "टाइम",
+          "start": 25.2,
+          "end": 25.42,
+          "probability": 0.976
+        },
+        {
+          "word": "बात",
+          "start": 25.42,
+          "end": 25.64,
+          "probability": 0.987
+        },
+        {
+          "word": "देखा",
+          "start": 25.64,
+          "end": 25.94,
+          "probability": 0.998
+        },
+        {
+          "word": "कि",
+          "start": 25.94,
+          "end": 26.16,
+          "probability": 0.933
+        },
+        {
+          "word": "revenue",
+          "start": 26.16,
+          "end": 26.46,
+          "probability": 0.58
+        },
+        {
+          "word": "धीरे",
+          "start": 26.46,
+          "end": 27,
+          "probability": 0.992
+        },
+        {
+          "word": "-धीरे",
+          "start": 27,
+          "end": 27.26,
+          "probability": 0.93
+        },
+        {
+          "word": "बढ़ने",
+          "start": 27.26,
+          "end": 27.62,
+          "probability": 0.997
+        },
+        {
+          "word": "लगा",
+          "start": 27.62,
+          "end": 27.9,
+          "probability": 0.999
+        },
+        {
+          "word": "था।",
+          "start": 27.9,
+          "end": 28.56,
+          "probability": 0.977
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 28.56,
+      "end": 30.98,
+      "text": "और मैंने एक नई ब्रांच भी खोल ली।",
+      "words": [
+        {
+          "word": "और",
+          "start": 28.56,
+          "end": 29.22,
+          "probability": 0.994
+        },
+        {
+          "word": "मैंने",
+          "start": 29.22,
+          "end": 29.5,
+          "probability": 0.997
+        },
+        {
+          "word": "एक",
+          "start": 29.5,
+          "end": 29.62,
+          "probability": 0.999
+        },
+        {
+          "word": "नई",
+          "start": 29.62,
+          "end": 29.82,
+          "probability": 0.992
+        },
+        {
+          "word": "ब्रांच",
+          "start": 29.82,
+          "end": 30.16,
+          "probability": 0.975
+        },
+        {
+          "word": "भी",
+          "start": 30.16,
+          "end": 30.32,
+          "probability": 0.998
+        },
+        {
+          "word": "खोल",
+          "start": 30.32,
+          "end": 30.6,
+          "probability": 0.982
+        },
+        {
+          "word": "ली।",
+          "start": 30.6,
+          "end": 30.98,
+          "probability": 0.994
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 30.98,
+      "end": 48.56,
+      "text": "जब मैंने ये बात वाइफ को excited होके बताई तब उसने बोला ये सब उस रिंग की वज़े से हुआ तो मैंने उसे बोला इस रिंग के वज़े से और वो कैसे तो पता चला उसने anytime एस्ट्रो पे एक astrologer से मेरी problem discuss की थी उन्होंने ही ये सिट्रीन सजेस्ट किया था और तब से य",
+      "words": [
+        {
+          "word": "जब",
+          "start": 30.98,
+          "end": 31.42,
+          "probability": 0.987
+        },
+        {
+          "word": "मैंने",
+          "start": 31.42,
+          "end": 31.66,
+          "probability": 0.985
+        },
+        {
+          "word": "ये",
+          "start": 31.66,
+          "end": 31.8,
+          "probability": 0.956
+        },
+        {
+          "word": "बात",
+          "start": 31.8,
+          "end": 31.98,
+          "probability": 0.996
+        },
+        {
+          "word": "वाइफ",
+          "start": 31.98,
+          "end": 32.24,
+          "probability": 0.931
+        },
+        {
+          "word": "को",
+          "start": 32.24,
+          "end": 32.36,
+          "probability": 0.993
+        },
+        {
+          "word": "excited",
+          "start": 32.36,
+          "end": 32.68,
+          "probability": 0.854
+        },
+        {
+          "word": "होके",
+          "start": 32.68,
+          "end": 33.02,
+          "probability": 0.921
+        },
+        {
+          "word": "बताई",
+          "start": 33.02,
+          "end": 33.34,
+          "probability": 0.996
+        },
+        {
+          "word": "तब",
+          "start": 33.34,
+          "end": 34.12,
+          "probability": 0.914
+        },
+        {
+          "word": "उसने",
+          "start": 34.12,
+          "end": 34.38,
+          "probability": 0.996
+        },
+        {
+          "word": "बोला",
+          "start": 34.38,
+          "end": 34.66,
+          "probability": 0.995
+        },
+        {
+          "word": "ये",
+          "start": 34.66,
+          "end": 34.94,
+          "probability": 0.967
+        },
+        {
+          "word": "सब",
+          "start": 34.94,
+          "end": 35.14,
+          "probability": 0.994
+        },
+        {
+          "word": "उस",
+          "start": 35.14,
+          "end": 35.3,
+          "probability": 0.996
+        },
+        {
+          "word": "रिंग",
+          "start": 35.3,
+          "end": 35.52,
+          "probability": 0.961
+        },
+        {
+          "word": "की",
+          "start": 35.52,
+          "end": 35.62,
+          "probability": 0.996
+        },
+        {
+          "word": "वज़े",
+          "start": 35.62,
+          "end": 35.86,
+          "probability": 0.952
+        },
+        {
+          "word": "से",
+          "start": 35.86,
+          "end": 35.98,
+          "probability": 0.963
+        },
+        {
+          "word": "हुआ",
+          "start": 35.98,
+          "end": 36.2,
+          "probability": 0.992
+        },
+        {
+          "word": "तो",
+          "start": 36.2,
+          "end": 37.1,
+          "probability": 0.875
+        },
+        {
+          "word": "मैंने",
+          "start": 37.1,
+          "end": 37.34,
+          "probability": 0.995
+        },
+        {
+          "word": "उसे",
+          "start": 37.34,
+          "end": 37.54,
+          "probability": 0.991
+        },
+        {
+          "word": "बोला",
+          "start": 37.54,
+          "end": 37.86,
+          "probability": 0.999
+        },
+        {
+          "word": "इस",
+          "start": 37.86,
+          "end": 38.78,
+          "probability": 0.992
+        },
+        {
+          "word": "रिंग",
+          "start": 38.78,
+          "end": 39.02,
+          "probability": 0.999
+        },
+        {
+          "word": "के",
+          "start": 39.02,
+          "end": 39.14,
+          "probability": 0.945
+        },
+        {
+          "word": "वज़े",
+          "start": 39.14,
+          "end": 39.38,
+          "probability": 0.997
+        },
+        {
+          "word": "से",
+          "start": 39.38,
+          "end": 39.58,
+          "probability": 0.998
+        },
+        {
+          "word": "और",
+          "start": 39.58,
+          "end": 39.92,
+          "probability": 0.997
+        },
+        {
+          "word": "वो",
+          "start": 39.92,
+          "end": 40.08,
+          "probability": 0.986
+        },
+        {
+          "word": "कैसे",
+          "start": 40.08,
+          "end": 40.4,
+          "probability": 0.998
+        },
+        {
+          "word": "तो",
+          "start": 40.4,
+          "end": 40.9,
+          "probability": 0.949
+        },
+        {
+          "word": "पता",
+          "start": 40.9,
+          "end": 41.18,
+          "probability": 0.982
+        },
+        {
+          "word": "चला",
+          "start": 41.18,
+          "end": 41.4,
+          "probability": 0.978
+        },
+        {
+          "word": "उसने",
+          "start": 41.4,
+          "end": 41.72,
+          "probability": 0.997
+        },
+        {
+          "word": "anytime",
+          "start": 41.72,
+          "end": 42.04,
+          "probability": 0.639
+        },
+        {
+          "word": "एस्ट्रो",
+          "start": 42.04,
+          "end": 42.56,
+          "probability": 0.843
+        },
+        {
+          "word": "पे",
+          "start": 42.56,
+          "end": 42.7,
+          "probability": 0.922
+        },
+        {
+          "word": "एक",
+          "start": 42.7,
+          "end": 42.92,
+          "probability": 0.999
+        },
+        {
+          "word": "astrologer",
+          "start": 42.92,
+          "end": 43.5,
+          "probability": 0.929
+        },
+        {
+          "word": "से",
+          "start": 43.5,
+          "end": 43.64,
+          "probability": 0.999
+        },
+        {
+          "word": "मेरी",
+          "start": 43.64,
+          "end": 43.86,
+          "probability": 0.997
+        },
+        {
+          "word": "problem",
+          "start": 43.86,
+          "end": 44.1,
+          "probability": 0.952
+        },
+        {
+          "word": "discuss",
+          "start": 44.1,
+          "end": 44.42,
+          "probability": 0.678
+        },
+        {
+          "word": "की",
+          "start": 44.42,
+          "end": 44.76,
+          "probability": 0.997
+        },
+        {
+          "word": "थी",
+          "start": 44.76,
+          "end": 44.92,
+          "probability": 0.996
+        },
+        {
+          "word": "उन्होंने",
+          "start": 44.92,
+          "end": 45.84,
+          "probability": 0.988
+        },
+        {
+          "word": "ही",
+          "start": 45.84,
+          "end": 45.98,
+          "probability": 0.978
+        },
+        {
+          "word": "ये",
+          "start": 45.98,
+          "end": 46.14,
+          "probability": 0.987
+        },
+        {
+          "word": "सिट्रीन",
+          "start": 46.14,
+          "end": 46.5,
+          "probability": 0.893
+        },
+        {
+          "word": "सजेस्ट",
+          "start": 46.5,
+          "end": 46.88,
+          "probability": 0.947
+        },
+        {
+          "word": "किया",
+          "start": 46.88,
+          "end": 47.14,
+          "probability": 0.997
+        },
+        {
+          "word": "था",
+          "start": 47.14,
+          "end": 47.34,
+          "probability": 0.998
+        },
+        {
+          "word": "और",
+          "start": 47.34,
+          "end": 48.06,
+          "probability": 0.997
+        },
+        {
+          "word": "तब",
+          "start": 48.06,
+          "end": 48.26,
+          "probability": 0.994
+        },
+        {
+          "word": "से",
+          "start": 48.26,
+          "end": 48.4,
+          "probability": 0.84
+        },
+        {
+          "word": "य",
+          "start": 48.4,
+          "end": 48.56,
+          "probability": 0.995
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 48.56,
+      "end": 49.44,
+      "text": "मेरे साथ ही है",
+      "words": [
+        {
+          "word": "मेरे",
+          "start": 48.56,
+          "end": 48.98,
+          "probability": 0.767
+        },
+        {
+          "word": "साथ",
+          "start": 48.98,
+          "end": 49.22,
+          "probability": 0.992
+        },
+        {
+          "word": "ही",
+          "start": 49.22,
+          "end": 49.38,
+          "probability": 0.984
+        },
+        {
+          "word": "है",
+          "start": 49.38,
+          "end": 49.44,
+          "probability": 0.96
+        }
+      ]
+    }
+  ]
+}

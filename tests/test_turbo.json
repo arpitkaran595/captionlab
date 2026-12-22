@@ -1,0 +1,208 @@
+{
+  "version": "1.0",
+  "metadata": {
+    "source_audio": "tests\\speech.wav",
+    "duration": 7.16,
+    "language": "en",
+    "detected_language": "en",
+    "language_probability": 0.999,
+    "model": "large-v3-turbo",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "elapsed_seconds": 9.38,
+    "total_words": 15,
+    "total_segments": 1
+  },
+  "words": [
+    {
+      "word": "Welcome",
+      "start": 0.0,
+      "end": 0.42,
+      "probability": 0.868
+    },
+    {
+      "word": "to",
+      "start": 0.42,
+      "end": 0.64,
+      "probability": 0.996
+    },
+    {
+      "word": "caption",
+      "start": 0.64,
+      "end": 1.02,
+      "probability": 0.125
+    },
+    {
+      "word": "lab.",
+      "start": 1.02,
+      "end": 1.4,
+      "probability": 0.936
+    },
+    {
+      "word": "This",
+      "start": 1.9,
+      "end": 2.56,
+      "probability": 0.947
+    },
+    {
+      "word": "is",
+      "start": 2.56,
+      "end": 2.68,
+      "probability": 0.998
+    },
+    {
+      "word": "a",
+      "start": 2.68,
+      "end": 2.82,
+      "probability": 0.998
+    },
+    {
+      "word": "local",
+      "start": 2.82,
+      "end": 3.06,
+      "probability": 0.979
+    },
+    {
+      "word": "word",
+      "start": 3.06,
+      "end": 3.36,
+      "probability": 0.962
+    },
+    {
+      "word": "level",
+      "start": 3.36,
+      "end": 3.64,
+      "probability": 0.771
+    },
+    {
+      "word": "subtitle",
+      "start": 3.64,
+      "end": 4.4,
+      "probability": 0.936
+    },
+    {
+      "word": "generator",
+      "start": 4.4,
+      "end": 4.78,
+      "probability": 0.988
+    },
+    {
+      "word": "running",
+      "start": 4.78,
+      "end": 5.14,
+      "probability": 0.994
+    },
+    {
+      "word": "completely",
+      "start": 5.14,
+      "end": 5.68,
+      "probability": 0.989
+    },
+    {
+      "word": "offline",
+      "start": 5.68,
+      "end": 6.12,
+      "probability": 0.99
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 6.12,
+      "text": "Welcome to caption lab. This is a local word level subtitle generator running completely offline",
+      "words": [
+        {
+          "word": "Welcome",
+          "start": 0.0,
+          "end": 0.42,
+          "probability": 0.868
+        },
+        {
+          "word": "to",
+          "start": 0.42,
+          "end": 0.64,
+          "probability": 0.996
+        },
+        {
+          "word": "caption",
+          "start": 0.64,
+          "end": 1.02,
+          "probability": 0.125
+        },
+        {
+          "word": "lab.",
+          "start": 1.02,
+          "end": 1.4,
+          "probability": 0.936
+        },
+        {
+          "word": "This",
+          "start": 1.9,
+          "end": 2.56,
+          "probability": 0.947
+        },
+        {
+          "word": "is",
+          "start": 2.56,
+          "end": 2.68,
+          "probability": 0.998
+        },
+        {
+          "word": "a",
+          "start": 2.68,
+          "end": 2.82,
+          "probability": 0.998
+        },
+        {
+          "word": "local",
+          "start": 2.82,
+          "end": 3.06,
+          "probability": 0.979
+        },
+        {
+          "word": "word",
+          "start": 3.06,
+          "end": 3.36,
+          "probability": 0.962
+        },
+        {
+          "word": "level",
+          "start": 3.36,
+          "end": 3.64,
+          "probability": 0.771
+        },
+        {
+          "word": "subtitle",
+          "start": 3.64,
+          "end": 4.4,
+          "probability": 0.936
+        },
+        {
+          "word": "generator",
+          "start": 4.4,
+          "end": 4.78,
+          "probability": 0.988
+        },
+        {
+          "word": "running",
+          "start": 4.78,
+          "end": 5.14,
+          "probability": 0.994
+        },
+        {
+          "word": "completely",
+          "start": 5.14,
+          "end": 5.68,
+          "probability": 0.989
+        },
+        {
+          "word": "offline",
+          "start": 5.68,
+          "end": 6.12,
+          "probability": 0.99
+        }
+      ]
+    }
+  ]
+}

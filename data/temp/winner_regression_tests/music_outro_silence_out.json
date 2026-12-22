@@ -1,0 +1,1662 @@
+{
+  "version": "1.0",
+  "metadata": {
+    "source_audio": "data/temp/winner_regression_tests\\music_outro_silence.wav",
+    "duration": 47.88,
+    "language": "en",
+    "detected_language": "en",
+    "language_probability": 1,
+    "model": "large-v3-turbo",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "model_device_display": "turbo on GPU",
+    "device_reason": "VRAM sufficient (2.9 GB free)",
+    "elapsed_seconds": 14.7,
+    "timing_breakdown": {
+      "model_load": 3.52,
+      "vad": 0.21,
+      "transcription": 10.97,
+      "gap_recovery": 0.0,
+      "sanitize": 0.0,
+      "total": 14.7
+    },
+    "gap_recovery_status": "Skipped (no gaps > 2.0s)",
+    "total_words": 131,
+    "total_segments": 7,
+    "potential_gaps": [],
+    "recovered_gaps_count": 0,
+    "sanitized_ufffd_count": 0
+  },
+  "words": [
+    {
+      "word": "My",
+      "start": 1.44,
+      "end": 2.46,
+      "probability": 0.793
+    },
+    {
+      "word": "boyfriend",
+      "start": 2.46,
+      "end": 2.88,
+      "probability": 0.998
+    },
+    {
+      "word": "lives",
+      "start": 2.88,
+      "end": 3.24,
+      "probability": 0.993
+    },
+    {
+      "word": "2",
+      "start": 3.24,
+      "end": 3.52,
+      "probability": 0.78
+    },
+    {
+      "word": ",000",
+      "start": 3.52,
+      "end": 3.94,
+      "probability": 0.992
+    },
+    {
+      "word": "miles",
+      "start": 3.94,
+      "end": 4.18,
+      "probability": 0.996
+    },
+    {
+      "word": "away",
+      "start": 4.18,
+      "end": 4.5,
+      "probability": 1.0
+    },
+    {
+      "word": "and",
+      "start": 4.5,
+      "end": 4.76,
+      "probability": 0.91
+    },
+    {
+      "word": "everyone",
+      "start": 4.76,
+      "end": 5.26,
+      "probability": 0.999
+    },
+    {
+      "word": "keeps",
+      "start": 5.26,
+      "end": 5.6,
+      "probability": 0.999
+    },
+    {
+      "word": "telling",
+      "start": 5.6,
+      "end": 5.84,
+      "probability": 1.0
+    },
+    {
+      "word": "me",
+      "start": 5.84,
+      "end": 6.08,
+      "probability": 1.0
+    },
+    {
+      "word": "that",
+      "start": 6.08,
+      "end": 6.3,
+      "probability": 0.995
+    },
+    {
+      "word": "this",
+      "start": 6.3,
+      "end": 6.52,
+      "probability": 0.998
+    },
+    {
+      "word": "relationship",
+      "start": 6.52,
+      "end": 7.18,
+      "probability": 0.999
+    },
+    {
+      "word": "won't",
+      "start": 7.18,
+      "end": 7.56,
+      "probability": 0.994
+    },
+    {
+      "word": "last",
+      "start": 7.56,
+      "end": 7.94,
+      "probability": 1.0
+    },
+    {
+      "word": "We've",
+      "start": 7.94,
+      "end": 8.86,
+      "probability": 0.507
+    },
+    {
+      "word": "been",
+      "start": 8.86,
+      "end": 8.98,
+      "probability": 0.999
+    },
+    {
+      "word": "doing",
+      "start": 8.98,
+      "end": 9.16,
+      "probability": 0.998
+    },
+    {
+      "word": "long",
+      "start": 9.16,
+      "end": 9.38,
+      "probability": 0.978
+    },
+    {
+      "word": "distance",
+      "start": 9.38,
+      "end": 9.72,
+      "probability": 0.927
+    },
+    {
+      "word": "for",
+      "start": 9.72,
+      "end": 10.1,
+      "probability": 0.998
+    },
+    {
+      "word": "two",
+      "start": 10.1,
+      "end": 10.3,
+      "probability": 0.901
+    },
+    {
+      "word": "years",
+      "start": 10.3,
+      "end": 10.7,
+      "probability": 0.999
+    },
+    {
+      "word": "and",
+      "start": 10.7,
+      "end": 11.04,
+      "probability": 0.835
+    },
+    {
+      "word": "honestly",
+      "start": 11.04,
+      "end": 11.44,
+      "probability": 0.985
+    },
+    {
+      "word": "I",
+      "start": 11.44,
+      "end": 12.08,
+      "probability": 0.767
+    },
+    {
+      "word": "was",
+      "start": 12.08,
+      "end": 12.2,
+      "probability": 0.998
+    },
+    {
+      "word": "starting",
+      "start": 12.2,
+      "end": 12.44,
+      "probability": 0.998
+    },
+    {
+      "word": "to",
+      "start": 12.44,
+      "end": 12.6,
+      "probability": 1.0
+    },
+    {
+      "word": "wonder",
+      "start": 12.6,
+      "end": 12.78,
+      "probability": 0.997
+    },
+    {
+      "word": "if",
+      "start": 12.78,
+      "end": 13.02,
+      "probability": 0.997
+    },
+    {
+      "word": "we",
+      "start": 13.02,
+      "end": 13.1,
+      "probability": 0.986
+    },
+    {
+      "word": "would",
+      "start": 13.1,
+      "end": 13.3,
+      "probability": 0.928
+    },
+    {
+      "word": "ever",
+      "start": 13.3,
+      "end": 13.68,
+      "probability": 0.987
+    },
+    {
+      "word": "actually",
+      "start": 13.68,
+      "end": 14.2,
+      "probability": 0.993
+    },
+    {
+      "word": "end",
+      "start": 14.2,
+      "end": 14.4,
+      "probability": 0.999
+    },
+    {
+      "word": "up",
+      "start": 14.4,
+      "end": 14.52,
+      "probability": 1.0
+    },
+    {
+      "word": "together",
+      "start": 14.52,
+      "end": 14.82,
+      "probability": 0.999
+    },
+    {
+      "word": "So",
+      "start": 14.82,
+      "end": 15.58,
+      "probability": 0.715
+    },
+    {
+      "word": "I",
+      "start": 15.58,
+      "end": 15.68,
+      "probability": 0.961
+    },
+    {
+      "word": "consulted",
+      "start": 15.68,
+      "end": 16.12,
+      "probability": 0.986
+    },
+    {
+      "word": "a",
+      "start": 16.12,
+      "end": 16.36,
+      "probability": 0.97
+    },
+    {
+      "word": "tarot",
+      "start": 16.36,
+      "end": 16.72,
+      "probability": 0.941
+    },
+    {
+      "word": "reader",
+      "start": 16.72,
+      "end": 17.02,
+      "probability": 0.996
+    },
+    {
+      "word": "on",
+      "start": 17.02,
+      "end": 17.68,
+      "probability": 0.984
+    },
+    {
+      "word": "Anytime",
+      "start": 17.68,
+      "end": 18.08,
+      "probability": 0.836
+    },
+    {
+      "word": "Astro",
+      "start": 18.08,
+      "end": 18.7,
+      "probability": 0.965
+    },
+    {
+      "word": "and",
+      "start": 18.7,
+      "end": 18.9,
+      "probability": 0.993
+    },
+    {
+      "word": "asked",
+      "start": 18.9,
+      "end": 19.32,
+      "probability": 0.998
+    },
+    {
+      "word": "about",
+      "start": 19.32,
+      "end": 19.64,
+      "probability": 0.994
+    },
+    {
+      "word": "the",
+      "start": 19.64,
+      "end": 19.78,
+      "probability": 0.999
+    },
+    {
+      "word": "future",
+      "start": 19.78,
+      "end": 20.12,
+      "probability": 1.0
+    },
+    {
+      "word": "of",
+      "start": 20.12,
+      "end": 20.3,
+      "probability": 0.999
+    },
+    {
+      "word": "this",
+      "start": 20.3,
+      "end": 20.48,
+      "probability": 0.998
+    },
+    {
+      "word": "relationship",
+      "start": 20.48,
+      "end": 21.04,
+      "probability": 1.0
+    },
+    {
+      "word": "She",
+      "start": 21.58,
+      "end": 22.08,
+      "probability": 0.964
+    },
+    {
+      "word": "told",
+      "start": 22.08,
+      "end": 22.38,
+      "probability": 1.0
+    },
+    {
+      "word": "me",
+      "start": 22.38,
+      "end": 22.66,
+      "probability": 1.0
+    },
+    {
+      "word": "by",
+      "start": 22.66,
+      "end": 22.9,
+      "probability": 0.65
+    },
+    {
+      "word": "the",
+      "start": 22.9,
+      "end": 23.06,
+      "probability": 1.0
+    },
+    {
+      "word": "end",
+      "start": 23.06,
+      "end": 23.24,
+      "probability": 1.0
+    },
+    {
+      "word": "of",
+      "start": 23.24,
+      "end": 23.38,
+      "probability": 1.0
+    },
+    {
+      "word": "the",
+      "start": 23.38,
+      "end": 23.5,
+      "probability": 0.998
+    },
+    {
+      "word": "year",
+      "start": 23.5,
+      "end": 23.82,
+      "probability": 1.0
+    },
+    {
+      "word": "one",
+      "start": 23.82,
+      "end": 24.52,
+      "probability": 0.718
+    },
+    {
+      "word": "of",
+      "start": 24.52,
+      "end": 24.7,
+      "probability": 1.0
+    },
+    {
+      "word": "you",
+      "start": 24.7,
+      "end": 24.82,
+      "probability": 1.0
+    },
+    {
+      "word": "will",
+      "start": 24.82,
+      "end": 24.98,
+      "probability": 0.999
+    },
+    {
+      "word": "make",
+      "start": 24.98,
+      "end": 25.16,
+      "probability": 1.0
+    },
+    {
+      "word": "a",
+      "start": 25.16,
+      "end": 25.26,
+      "probability": 1.0
+    },
+    {
+      "word": "big",
+      "start": 25.26,
+      "end": 25.42,
+      "probability": 1.0
+    },
+    {
+      "word": "decision",
+      "start": 25.42,
+      "end": 25.8,
+      "probability": 0.999
+    },
+    {
+      "word": "to",
+      "start": 25.8,
+      "end": 26.04,
+      "probability": 1.0
+    },
+    {
+      "word": "move",
+      "start": 26.04,
+      "end": 26.44,
+      "probability": 1.0
+    },
+    {
+      "word": "and",
+      "start": 26.44,
+      "end": 26.9,
+      "probability": 0.867
+    },
+    {
+      "word": "that",
+      "start": 26.9,
+      "end": 27.04,
+      "probability": 0.999
+    },
+    {
+      "word": "will",
+      "start": 27.04,
+      "end": 27.18,
+      "probability": 0.995
+    },
+    {
+      "word": "bring",
+      "start": 27.18,
+      "end": 27.38,
+      "probability": 0.999
+    },
+    {
+      "word": "you",
+      "start": 27.38,
+      "end": 27.54,
+      "probability": 0.996
+    },
+    {
+      "word": "closer",
+      "start": 27.54,
+      "end": 27.9,
+      "probability": 0.999
+    },
+    {
+      "word": "to",
+      "start": 27.9,
+      "end": 28.08,
+      "probability": 1.0
+    },
+    {
+      "word": "marriage",
+      "start": 28.08,
+      "end": 28.44,
+      "probability": 0.996
+    },
+    {
+      "word": "I",
+      "start": 28.44,
+      "end": 29.34,
+      "probability": 0.895
+    },
+    {
+      "word": "wanted",
+      "start": 29.34,
+      "end": 29.64,
+      "probability": 0.979
+    },
+    {
+      "word": "to",
+      "start": 29.64,
+      "end": 29.86,
+      "probability": 0.999
+    },
+    {
+      "word": "believe",
+      "start": 29.86,
+      "end": 30.14,
+      "probability": 0.996
+    },
+    {
+      "word": "her",
+      "start": 30.14,
+      "end": 30.38,
+      "probability": 0.917
+    },
+    {
+      "word": "but",
+      "start": 30.38,
+      "end": 30.56,
+      "probability": 0.723
+    },
+    {
+      "word": "I",
+      "start": 30.56,
+      "end": 30.74,
+      "probability": 0.536
+    },
+    {
+      "word": "wasn't",
+      "start": 30.74,
+      "end": 30.94,
+      "probability": 0.995
+    },
+    {
+      "word": "expecting",
+      "start": 30.94,
+      "end": 31.42,
+      "probability": 0.998
+    },
+    {
+      "word": "much",
+      "start": 31.42,
+      "end": 31.94,
+      "probability": 0.998
+    },
+    {
+      "word": "Then",
+      "start": 31.94,
+      "end": 32.8,
+      "probability": 0.078
+    },
+    {
+      "word": "last",
+      "start": 32.8,
+      "end": 33.46,
+      "probability": 0.53
+    },
+    {
+      "word": "month",
+      "start": 33.46,
+      "end": 33.74,
+      "probability": 0.998
+    },
+    {
+      "word": "he",
+      "start": 33.74,
+      "end": 34.0,
+      "probability": 0.879
+    },
+    {
+      "word": "called",
+      "start": 34.0,
+      "end": 34.26,
+      "probability": 0.995
+    },
+    {
+      "word": "me",
+      "start": 34.26,
+      "end": 34.52,
+      "probability": 0.998
+    },
+    {
+      "word": "and",
+      "start": 34.52,
+      "end": 34.84,
+      "probability": 0.929
+    },
+    {
+      "word": "he",
+      "start": 34.84,
+      "end": 34.94,
+      "probability": 0.86
+    },
+    {
+      "word": "said",
+      "start": 34.94,
+      "end": 35.1,
+      "probability": 0.998
+    },
+    {
+      "word": "he'd",
+      "start": 35.1,
+      "end": 35.26,
+      "probability": 0.886
+    },
+    {
+      "word": "applied",
+      "start": 35.26,
+      "end": 35.54,
+      "probability": 0.972
+    },
+    {
+      "word": "for",
+      "start": 35.54,
+      "end": 35.76,
+      "probability": 0.998
+    },
+    {
+      "word": "a",
+      "start": 35.76,
+      "end": 35.86,
+      "probability": 0.996
+    },
+    {
+      "word": "job",
+      "start": 35.86,
+      "end": 36.12,
+      "probability": 0.999
+    },
+    {
+      "word": "in",
+      "start": 36.12,
+      "end": 36.38,
+      "probability": 0.986
+    },
+    {
+      "word": "my",
+      "start": 36.38,
+      "end": 36.6,
+      "probability": 0.962
+    },
+    {
+      "word": "city",
+      "start": 36.6,
+      "end": 37.0,
+      "probability": 0.976
+    },
+    {
+      "word": "and",
+      "start": 37.0,
+      "end": 37.64,
+      "probability": 0.761
+    },
+    {
+      "word": "we'll",
+      "start": 37.64,
+      "end": 37.8,
+      "probability": 0.956
+    },
+    {
+      "word": "be",
+      "start": 37.8,
+      "end": 37.9,
+      "probability": 0.999
+    },
+    {
+      "word": "celebrating",
+      "start": 37.9,
+      "end": 38.46,
+      "probability": 0.998
+    },
+    {
+      "word": "Christmas",
+      "start": 38.46,
+      "end": 38.88,
+      "probability": 0.987
+    },
+    {
+      "word": "together",
+      "start": 38.88,
+      "end": 39.34,
+      "probability": 0.992
+    },
+    {
+      "word": "She",
+      "start": 39.34,
+      "end": 40.12,
+      "probability": 0.668
+    },
+    {
+      "word": "predicted",
+      "start": 40.12,
+      "end": 40.58,
+      "probability": 0.996
+    },
+    {
+      "word": "the",
+      "start": 40.58,
+      "end": 40.94,
+      "probability": 0.981
+    },
+    {
+      "word": "exact",
+      "start": 40.94,
+      "end": 41.42,
+      "probability": 0.998
+    },
+    {
+      "word": "turning",
+      "start": 41.42,
+      "end": 41.72,
+      "probability": 0.988
+    },
+    {
+      "word": "point",
+      "start": 41.72,
+      "end": 41.98,
+      "probability": 0.999
+    },
+    {
+      "word": "in",
+      "start": 41.98,
+      "end": 42.16,
+      "probability": 0.996
+    },
+    {
+      "word": "our",
+      "start": 42.16,
+      "end": 42.3,
+      "probability": 0.995
+    },
+    {
+      "word": "relationship",
+      "start": 42.3,
+      "end": 42.92,
+      "probability": 0.999
+    },
+    {
+      "word": "and",
+      "start": 42.92,
+      "end": 43.32,
+      "probability": 0.846
+    },
+    {
+      "word": "I'm",
+      "start": 43.32,
+      "end": 43.52,
+      "probability": 0.978
+    },
+    {
+      "word": "honestly",
+      "start": 43.52,
+      "end": 44.2,
+      "probability": 0.976
+    },
+    {
+      "word": "still",
+      "start": 44.2,
+      "end": 44.72,
+      "probability": 0.977
+    },
+    {
+      "word": "shook",
+      "start": 44.72,
+      "end": 45.08,
+      "probability": 0.952
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "start": 1.44,
+      "end": 7.94,
+      "text": "My boyfriend lives 2,000 miles away and everyone keeps telling me that this relationship won't last",
+      "words": [
+        {
+          "word": "My",
+          "start": 1.44,
+          "end": 2.46,
+          "probability": 0.793
+        },
+        {
+          "word": "boyfriend",
+          "start": 2.46,
+          "end": 2.88,
+          "probability": 0.998
+        },
+        {
+          "word": "lives",
+          "start": 2.88,
+          "end": 3.24,
+          "probability": 0.993
+        },
+        {
+          "word": "2",
+          "start": 3.24,
+          "end": 3.52,
+          "probability": 0.78
+        },
+        {
+          "word": ",000",
+          "start": 3.52,
+          "end": 3.94,
+          "probability": 0.992
+        },
+        {
+          "word": "miles",
+          "start": 3.94,
+          "end": 4.18,
+          "probability": 0.996
+        },
+        {
+          "word": "away",
+          "start": 4.18,
+          "end": 4.5,
+          "probability": 1.0
+        },
+        {
+          "word": "and",
+          "start": 4.5,
+          "end": 4.76,
+          "probability": 0.91
+        },
+        {
+          "word": "everyone",
+          "start": 4.76,
+          "end": 5.26,
+          "probability": 0.999
+        },
+        {
+          "word": "keeps",
+          "start": 5.26,
+          "end": 5.6,
+          "probability": 0.999
+        },
+        {
+          "word": "telling",
+          "start": 5.6,
+          "end": 5.84,
+          "probability": 1.0
+        },
+        {
+          "word": "me",
+          "start": 5.84,
+          "end": 6.08,
+          "probability": 1.0
+        },
+        {
+          "word": "that",
+          "start": 6.08,
+          "end": 6.3,
+          "probability": 0.995
+        },
+        {
+          "word": "this",
+          "start": 6.3,
+          "end": 6.52,
+          "probability": 0.998
+        },
+        {
+          "word": "relationship",
+          "start": 6.52,
+          "end": 7.18,
+          "probability": 0.999
+        },
+        {
+          "word": "won't",
+          "start": 7.18,
+          "end": 7.56,
+          "probability": 0.994
+        },
+        {
+          "word": "last",
+          "start": 7.56,
+          "end": 7.94,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 7.94,
+      "end": 14.82,
+      "text": "We've been doing long distance for two years and honestly I was starting to wonder if we would ever actually end up together",
+      "words": [
+        {
+          "word": "We've",
+          "start": 7.94,
+          "end": 8.86,
+          "probability": 0.507
+        },
+        {
+          "word": "been",
+          "start": 8.86,
+          "end": 8.98,
+          "probability": 0.999
+        },
+        {
+          "word": "doing",
+          "start": 8.98,
+          "end": 9.16,
+          "probability": 0.998
+        },
+        {
+          "word": "long",
+          "start": 9.16,
+          "end": 9.38,
+          "probability": 0.978
+        },
+        {
+          "word": "distance",
+          "start": 9.38,
+          "end": 9.72,
+          "probability": 0.927
+        },
+        {
+          "word": "for",
+          "start": 9.72,
+          "end": 10.1,
+          "probability": 0.998
+        },
+        {
+          "word": "two",
+          "start": 10.1,
+          "end": 10.3,
+          "probability": 0.901
+        },
+        {
+          "word": "years",
+          "start": 10.3,
+          "end": 10.7,
+          "probability": 0.999
+        },
+        {
+          "word": "and",
+          "start": 10.7,
+          "end": 11.04,
+          "probability": 0.835
+        },
+        {
+          "word": "honestly",
+          "start": 11.04,
+          "end": 11.44,
+          "probability": 0.985
+        },
+        {
+          "word": "I",
+          "start": 11.44,
+          "end": 12.08,
+          "probability": 0.767
+        },
+        {
+          "word": "was",
+          "start": 12.08,
+          "end": 12.2,
+          "probability": 0.998
+        },
+        {
+          "word": "starting",
+          "start": 12.2,
+          "end": 12.44,
+          "probability": 0.998
+        },
+        {
+          "word": "to",
+          "start": 12.44,
+          "end": 12.6,
+          "probability": 1.0
+        },
+        {
+          "word": "wonder",
+          "start": 12.6,
+          "end": 12.78,
+          "probability": 0.997
+        },
+        {
+          "word": "if",
+          "start": 12.78,
+          "end": 13.02,
+          "probability": 0.997
+        },
+        {
+          "word": "we",
+          "start": 13.02,
+          "end": 13.1,
+          "probability": 0.986
+        },
+        {
+          "word": "would",
+          "start": 13.1,
+          "end": 13.3,
+          "probability": 0.928
+        },
+        {
+          "word": "ever",
+          "start": 13.3,
+          "end": 13.68,
+          "probability": 0.987
+        },
+        {
+          "word": "actually",
+          "start": 13.68,
+          "end": 14.2,
+          "probability": 0.993
+        },
+        {
+          "word": "end",
+          "start": 14.2,
+          "end": 14.4,
+          "probability": 0.999
+        },
+        {
+          "word": "up",
+          "start": 14.4,
+          "end": 14.52,
+          "probability": 1.0
+        },
+        {
+          "word": "together",
+          "start": 14.52,
+          "end": 14.82,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 14.82,
+      "end": 21.04,
+      "text": "So I consulted a tarot reader on Anytime Astro and asked about the future of this relationship",
+      "words": [
+        {
+          "word": "So",
+          "start": 14.82,
+          "end": 15.58,
+          "probability": 0.715
+        },
+        {
+          "word": "I",
+          "start": 15.58,
+          "end": 15.68,
+          "probability": 0.961
+        },
+        {
+          "word": "consulted",
+          "start": 15.68,
+          "end": 16.12,
+          "probability": 0.986
+        },
+        {
+          "word": "a",
+          "start": 16.12,
+          "end": 16.36,
+          "probability": 0.97
+        },
+        {
+          "word": "tarot",
+          "start": 16.36,
+          "end": 16.72,
+          "probability": 0.941
+        },
+        {
+          "word": "reader",
+          "start": 16.72,
+          "end": 17.02,
+          "probability": 0.996
+        },
+        {
+          "word": "on",
+          "start": 17.02,
+          "end": 17.68,
+          "probability": 0.984
+        },
+        {
+          "word": "Anytime",
+          "start": 17.68,
+          "end": 18.08,
+          "probability": 0.836
+        },
+        {
+          "word": "Astro",
+          "start": 18.08,
+          "end": 18.7,
+          "probability": 0.965
+        },
+        {
+          "word": "and",
+          "start": 18.7,
+          "end": 18.9,
+          "probability": 0.993
+        },
+        {
+          "word": "asked",
+          "start": 18.9,
+          "end": 19.32,
+          "probability": 0.998
+        },
+        {
+          "word": "about",
+          "start": 19.32,
+          "end": 19.64,
+          "probability": 0.994
+        },
+        {
+          "word": "the",
+          "start": 19.64,
+          "end": 19.78,
+          "probability": 0.999
+        },
+        {
+          "word": "future",
+          "start": 19.78,
+          "end": 20.12,
+          "probability": 1.0
+        },
+        {
+          "word": "of",
+          "start": 20.12,
+          "end": 20.3,
+          "probability": 0.999
+        },
+        {
+          "word": "this",
+          "start": 20.3,
+          "end": 20.48,
+          "probability": 0.998
+        },
+        {
+          "word": "relationship",
+          "start": 20.48,
+          "end": 21.04,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 21.58,
+      "end": 28.44,
+      "text": "She told me by the end of the year one of you will make a big decision to move and that will bring you closer to marriage",
+      "words": [
+        {
+          "word": "She",
+          "start": 21.58,
+          "end": 22.08,
+          "probability": 0.964
+        },
+        {
+          "word": "told",
+          "start": 22.08,
+          "end": 22.38,
+          "probability": 1.0
+        },
+        {
+          "word": "me",
+          "start": 22.38,
+          "end": 22.66,
+          "probability": 1.0
+        },
+        {
+          "word": "by",
+          "start": 22.66,
+          "end": 22.9,
+          "probability": 0.65
+        },
+        {
+          "word": "the",
+          "start": 22.9,
+          "end": 23.06,
+          "probability": 1.0
+        },
+        {
+          "word": "end",
+          "start": 23.06,
+          "end": 23.24,
+          "probability": 1.0
+        },
+        {
+          "word": "of",
+          "start": 23.24,
+          "end": 23.38,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 23.38,
+          "end": 23.5,
+          "probability": 0.998
+        },
+        {
+          "word": "year",
+          "start": 23.5,
+          "end": 23.82,
+          "probability": 1.0
+        },
+        {
+          "word": "one",
+          "start": 23.82,
+          "end": 24.52,
+          "probability": 0.718
+        },
+        {
+          "word": "of",
+          "start": 24.52,
+          "end": 24.7,
+          "probability": 1.0
+        },
+        {
+          "word": "you",
+          "start": 24.7,
+          "end": 24.82,
+          "probability": 1.0
+        },
+        {
+          "word": "will",
+          "start": 24.82,
+          "end": 24.98,
+          "probability": 0.999
+        },
+        {
+          "word": "make",
+          "start": 24.98,
+          "end": 25.16,
+          "probability": 1.0
+        },
+        {
+          "word": "a",
+          "start": 25.16,
+          "end": 25.26,
+          "probability": 1.0
+        },
+        {
+          "word": "big",
+          "start": 25.26,
+          "end": 25.42,
+          "probability": 1.0
+        },
+        {
+          "word": "decision",
+          "start": 25.42,
+          "end": 25.8,
+          "probability": 0.999
+        },
+        {
+          "word": "to",
+          "start": 25.8,
+          "end": 26.04,
+          "probability": 1.0
+        },
+        {
+          "word": "move",
+          "start": 26.04,
+          "end": 26.44,
+          "probability": 1.0
+        },
+        {
+          "word": "and",
+          "start": 26.44,
+          "end": 26.9,
+          "probability": 0.867
+        },
+        {
+          "word": "that",
+          "start": 26.9,
+          "end": 27.04,
+          "probability": 0.999
+        },
+        {
+          "word": "will",
+          "start": 27.04,
+          "end": 27.18,
+          "probability": 0.995
+        },
+        {
+          "word": "bring",
+          "start": 27.18,
+          "end": 27.38,
+          "probability": 0.999
+        },
+        {
+          "word": "you",
+          "start": 27.38,
+          "end": 27.54,
+          "probability": 0.996
+        },
+        {
+          "word": "closer",
+          "start": 27.54,
+          "end": 27.9,
+          "probability": 0.999
+        },
+        {
+          "word": "to",
+          "start": 27.9,
+          "end": 28.08,
+          "probability": 1.0
+        },
+        {
+          "word": "marriage",
+          "start": 28.08,
+          "end": 28.44,
+          "probability": 0.996
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 28.44,
+      "end": 31.94,
+      "text": "I wanted to believe her but I wasn't expecting much",
+      "words": [
+        {
+          "word": "I",
+          "start": 28.44,
+          "end": 29.34,
+          "probability": 0.895
+        },
+        {
+          "word": "wanted",
+          "start": 29.34,
+          "end": 29.64,
+          "probability": 0.979
+        },
+        {
+          "word": "to",
+          "start": 29.64,
+          "end": 29.86,
+          "probability": 0.999
+        },
+        {
+          "word": "believe",
+          "start": 29.86,
+          "end": 30.14,
+          "probability": 0.996
+        },
+        {
+          "word": "her",
+          "start": 30.14,
+          "end": 30.38,
+          "probability": 0.917
+        },
+        {
+          "word": "but",
+          "start": 30.38,
+          "end": 30.56,
+          "probability": 0.723
+        },
+        {
+          "word": "I",
+          "start": 30.56,
+          "end": 30.74,
+          "probability": 0.536
+        },
+        {
+          "word": "wasn't",
+          "start": 30.74,
+          "end": 30.94,
+          "probability": 0.995
+        },
+        {
+          "word": "expecting",
+          "start": 30.94,
+          "end": 31.42,
+          "probability": 0.998
+        },
+        {
+          "word": "much",
+          "start": 31.42,
+          "end": 31.94,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 31.94,
+      "end": 39.34,
+      "text": "Then last month he called me and he said he'd applied for a job in my city and we'll be celebrating Christmas together",
+      "words": [
+        {
+          "word": "Then",
+          "start": 31.94,
+          "end": 32.8,
+          "probability": 0.078
+        },
+        {
+          "word": "last",
+          "start": 32.8,
+          "end": 33.46,
+          "probability": 0.53
+        },
+        {
+          "word": "month",
+          "start": 33.46,
+          "end": 33.74,
+          "probability": 0.998
+        },
+        {
+          "word": "he",
+          "start": 33.74,
+          "end": 34.0,
+          "probability": 0.879
+        },
+        {
+          "word": "called",
+          "start": 34.0,
+          "end": 34.26,
+          "probability": 0.995
+        },
+        {
+          "word": "me",
+          "start": 34.26,
+          "end": 34.52,
+          "probability": 0.998
+        },
+        {
+          "word": "and",
+          "start": 34.52,
+          "end": 34.84,
+          "probability": 0.929
+        },
+        {
+          "word": "he",
+          "start": 34.84,
+          "end": 34.94,
+          "probability": 0.86
+        },
+        {
+          "word": "said",
+          "start": 34.94,
+          "end": 35.1,
+          "probability": 0.998
+        },
+        {
+          "word": "he'd",
+          "start": 35.1,
+          "end": 35.26,
+          "probability": 0.886
+        },
+        {
+          "word": "applied",
+          "start": 35.26,
+          "end": 35.54,
+          "probability": 0.972
+        },
+        {
+          "word": "for",
+          "start": 35.54,
+          "end": 35.76,
+          "probability": 0.998
+        },
+        {
+          "word": "a",
+          "start": 35.76,
+          "end": 35.86,
+          "probability": 0.996
+        },
+        {
+          "word": "job",
+          "start": 35.86,
+          "end": 36.12,
+          "probability": 0.999
+        },
+        {
+          "word": "in",
+          "start": 36.12,
+          "end": 36.38,
+          "probability": 0.986
+        },
+        {
+          "word": "my",
+          "start": 36.38,
+          "end": 36.6,
+          "probability": 0.962
+        },
+        {
+          "word": "city",
+          "start": 36.6,
+          "end": 37.0,
+          "probability": 0.976
+        },
+        {
+          "word": "and",
+          "start": 37.0,
+          "end": 37.64,
+          "probability": 0.761
+        },
+        {
+          "word": "we'll",
+          "start": 37.64,
+          "end": 37.8,
+          "probability": 0.956
+        },
+        {
+          "word": "be",
+          "start": 37.8,
+          "end": 37.9,
+          "probability": 0.999
+        },
+        {
+          "word": "celebrating",
+          "start": 37.9,
+          "end": 38.46,
+          "probability": 0.998
+        },
+        {
+          "word": "Christmas",
+          "start": 38.46,
+          "end": 38.88,
+          "probability": 0.987
+        },
+        {
+          "word": "together",
+          "start": 38.88,
+          "end": 39.34,
+          "probability": 0.992
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 39.34,
+      "end": 45.08,
+      "text": "She predicted the exact turning point in our relationship and I'm honestly still shook",
+      "words": [
+        {
+          "word": "She",
+          "start": 39.34,
+          "end": 40.12,
+          "probability": 0.668
+        },
+        {
+          "word": "predicted",
+          "start": 40.12,
+          "end": 40.58,
+          "probability": 0.996
+        },
+        {
+          "word": "the",
+          "start": 40.58,
+          "end": 40.94,
+          "probability": 0.981
+        },
+        {
+          "word": "exact",
+          "start": 40.94,
+          "end": 41.42,
+          "probability": 0.998
+        },
+        {
+          "word": "turning",
+          "start": 41.42,
+          "end": 41.72,
+          "probability": 0.988
+        },
+        {
+          "word": "point",
+          "start": 41.72,
+          "end": 41.98,
+          "probability": 0.999
+        },
+        {
+          "word": "in",
+          "start": 41.98,
+          "end": 42.16,
+          "probability": 0.996
+        },
+        {
+          "word": "our",
+          "start": 42.16,
+          "end": 42.3,
+          "probability": 0.995
+        },
+        {
+          "word": "relationship",
+          "start": 42.3,
+          "end": 42.92,
+          "probability": 0.999
+        },
+        {
+          "word": "and",
+          "start": 42.92,
+          "end": 43.32,
+          "probability": 0.846
+        },
+        {
+          "word": "I'm",
+          "start": 43.32,
+          "end": 43.52,
+          "probability": 0.978
+        },
+        {
+          "word": "honestly",
+          "start": 43.52,
+          "end": 44.2,
+          "probability": 0.976
+        },
+        {
+          "word": "still",
+          "start": 44.2,
+          "end": 44.72,
+          "probability": 0.977
+        },
+        {
+          "word": "shook",
+          "start": 44.72,
+          "end": 45.08,
+          "probability": 0.952
+        }
+      ]
+    }
+  ]
+}

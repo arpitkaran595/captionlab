@@ -1,0 +1,950 @@
+{
+  "schemaVersion": 1,
+  "id": "6f48de3e-bc51-4aa5-b1c2-bd138c8c78b3",
+  "name": "Untitled project - Nov 23, 2026",
+  "createdAt": "2026-11-23T05:21:42.473Z",
+  "updatedAt": "2026-11-23T05:21:42.473Z",
+  "sourceVideo": {
+    "filename": "6f48de3e-bc51-4aa5-b1c2-bd138c8c78b3.mp4",
+    "path": "",
+    "size": 0,
+    "duration": 48.4,
+    "width": 1920,
+    "height": 1080,
+    "rotation": 0,
+    "fps": 24
+  },
+  "language": "en",
+  "transcription": {
+    "status": "completed",
+    "metadata": {
+      "source_audio": "D:\\Documents\\ALL Tools\\CaptionLab\\data\\temp\\6f48de3e-bc51-4aa5-b1c2-bd138c8c78b3.wav",
+      "duration": 48.4,
+      "language": "en",
+      "detected_language": "en",
+      "language_probability": 1,
+      "model": "small",
+      "device": "cuda",
+      "compute_type": "int8_float16",
+      "elapsed_seconds": 36.94,
+      "total_words": 147,
+      "total_segments": 9
+    }
+  },
+  "words": [
+    {
+      "word": "I",
+      "start": 0,
+      "end": 0.2,
+      "probability": 0.861
+    },
+    {
+      "word": "was",
+      "start": 0.2,
+      "end": 0.34,
+      "probability": 0.893
+    },
+    {
+      "word": "single",
+      "start": 0.34,
+      "end": 0.66,
+      "probability": 0.993
+    },
+    {
+      "word": "for",
+      "start": 0.66,
+      "end": 0.94,
+      "probability": 0.995
+    },
+    {
+      "word": "three",
+      "start": 0.94,
+      "end": 1.24,
+      "probability": 0.638
+    },
+    {
+      "word": "years",
+      "start": 1.24,
+      "end": 1.62,
+      "probability": 0.994
+    },
+    {
+      "word": "and",
+      "start": 1.62,
+      "end": 2.22,
+      "probability": 0.722
+    },
+    {
+      "word": "honestly",
+      "start": 2.22,
+      "end": 2.84,
+      "probability": 0.793
+    },
+    {
+      "word": "I",
+      "start": 2.84,
+      "end": 3.14,
+      "probability": 0.695
+    },
+    {
+      "word": "started",
+      "start": 3.14,
+      "end": 3.38,
+      "probability": 0.331
+    },
+    {
+      "word": "thinking",
+      "start": 3.38,
+      "end": 3.86,
+      "probability": 0.966
+    },
+    {
+      "word": "I'd",
+      "start": 3.86,
+      "end": 4.48,
+      "probability": 0.824
+    },
+    {
+      "word": "never",
+      "start": 4.48,
+      "end": 4.66,
+      "probability": 0.996
+    },
+    {
+      "word": "find",
+      "start": 4.66,
+      "end": 4.92,
+      "probability": 0.981
+    },
+    {
+      "word": "the",
+      "start": 4.92,
+      "end": 5.04,
+      "probability": 0.993
+    },
+    {
+      "word": "right",
+      "start": 5.04,
+      "end": 5.18,
+      "probability": 0.998
+    },
+    {
+      "word": "person.",
+      "start": 5.18,
+      "end": 5.64,
+      "probability": 0.997
+    },
+    {
+      "word": "So",
+      "start": 5.88,
+      "end": 6.08,
+      "probability": 0.903
+    },
+    {
+      "word": "I",
+      "start": 6.08,
+      "end": 6.3,
+      "probability": 0.876
+    },
+    {
+      "word": "decided",
+      "start": 6.3,
+      "end": 6.62,
+      "probability": 0.995
+    },
+    {
+      "word": "to",
+      "start": 6.62,
+      "end": 6.86,
+      "probability": 0.997
+    },
+    {
+      "word": "try",
+      "start": 6.86,
+      "end": 7.18,
+      "probability": 0.987
+    },
+    {
+      "word": "anytime",
+      "start": 7.18,
+      "end": 7.68,
+      "probability": 0.694
+    },
+    {
+      "word": "extra",
+      "start": 7.68,
+      "end": 8.14,
+      "probability": 0.25
+    },
+    {
+      "word": "and",
+      "start": 8.14,
+      "end": 8.46,
+      "probability": 0.984
+    },
+    {
+      "word": "ask",
+      "start": 8.46,
+      "end": 8.88,
+      "probability": 0.867
+    },
+    {
+      "word": "Tarot",
+      "start": 8.88,
+      "end": 9.24,
+      "probability": 0.53
+    },
+    {
+      "word": "reader",
+      "start": 9.24,
+      "end": 9.52,
+      "probability": 0.827
+    },
+    {
+      "word": "Vave",
+      "start": 9.52,
+      "end": 9.98,
+      "probability": 0.521
+    },
+    {
+      "word": "Avi",
+      "start": 9.98,
+      "end": 10.34,
+      "probability": 0.683
+    },
+    {
+      "word": "when",
+      "start": 10.34,
+      "end": 10.76,
+      "probability": 0.935
+    },
+    {
+      "word": "I",
+      "start": 10.76,
+      "end": 10.88,
+      "probability": 0.978
+    },
+    {
+      "word": "finally",
+      "start": 10.88,
+      "end": 11.34,
+      "probability": 0.427
+    },
+    {
+      "word": "meet",
+      "start": 11.34,
+      "end": 11.7,
+      "probability": 0.971
+    },
+    {
+      "word": "someone",
+      "start": 11.7,
+      "end": 12.2,
+      "probability": 0.991
+    },
+    {
+      "word": "special.",
+      "start": 12.2,
+      "end": 12.64,
+      "probability": 0.99
+    },
+    {
+      "word": "She",
+      "start": 12.9,
+      "end": 13.2,
+      "probability": 0.972
+    },
+    {
+      "word": "told",
+      "start": 13.2,
+      "end": 13.44,
+      "probability": 0.996
+    },
+    {
+      "word": "me",
+      "start": 13.44,
+      "end": 13.68,
+      "probability": 0.998
+    },
+    {
+      "word": "on",
+      "start": 13.68,
+      "end": 14.3,
+      "probability": 0.226
+    },
+    {
+      "word": "the",
+      "start": 14.3,
+      "end": 14.44,
+      "probability": 0.982
+    },
+    {
+      "word": "12th",
+      "start": 14.44,
+      "end": 15.04,
+      "probability": 0.941
+    },
+    {
+      "word": "of",
+      "start": 15.04,
+      "end": 15.18,
+      "probability": 0.957
+    },
+    {
+      "word": "the",
+      "start": 15.18,
+      "end": 15.34,
+      "probability": 0.924
+    },
+    {
+      "word": "next",
+      "start": 15.34,
+      "end": 15.56,
+      "probability": 0.996
+    },
+    {
+      "word": "month",
+      "start": 15.56,
+      "end": 15.98,
+      "probability": 0.998
+    },
+    {
+      "word": "you'll",
+      "start": 15.98,
+      "end": 16.44,
+      "probability": 0.835
+    },
+    {
+      "word": "meet",
+      "start": 16.44,
+      "end": 16.62,
+      "probability": 0.994
+    },
+    {
+      "word": "someone",
+      "start": 16.62,
+      "end": 17.08,
+      "probability": 0.993
+    },
+    {
+      "word": "at",
+      "start": 17.08,
+      "end": 17.44,
+      "probability": 0.996
+    },
+    {
+      "word": "a",
+      "start": 17.44,
+      "end": 17.56,
+      "probability": 0.939
+    },
+    {
+      "word": "friend's",
+      "start": 17.56,
+      "end": 17.92,
+      "probability": 0.953
+    },
+    {
+      "word": "birthday",
+      "start": 17.92,
+      "end": 18.24,
+      "probability": 0.99
+    },
+    {
+      "word": "party.",
+      "start": 18.24,
+      "end": 18.78,
+      "probability": 0.999
+    },
+    {
+      "word": "You",
+      "start": 19,
+      "end": 19.12,
+      "probability": 0.981
+    },
+    {
+      "word": "probably",
+      "start": 19.12,
+      "end": 19.46,
+      "probability": 0.984
+    },
+    {
+      "word": "won't",
+      "start": 19.46,
+      "end": 19.84,
+      "probability": 0.964
+    },
+    {
+      "word": "notice",
+      "start": 19.84,
+      "end": 20.14,
+      "probability": 0.987
+    },
+    {
+      "word": "him",
+      "start": 20.14,
+      "end": 20.3,
+      "probability": 0.995
+    },
+    {
+      "word": "at",
+      "start": 20.3,
+      "end": 20.42,
+      "probability": 0.989
+    },
+    {
+      "word": "first",
+      "start": 20.42,
+      "end": 20.72,
+      "probability": 0.994
+    },
+    {
+      "word": "but",
+      "start": 20.72,
+      "end": 21.04,
+      "probability": 0.484
+    },
+    {
+      "word": "he'll",
+      "start": 21.04,
+      "end": 21.34,
+      "probability": 0.984
+    },
+    {
+      "word": "approach",
+      "start": 21.34,
+      "end": 21.78,
+      "probability": 0.994
+    },
+    {
+      "word": "you",
+      "start": 21.78,
+      "end": 21.98,
+      "probability": 0.992
+    },
+    {
+      "word": "before",
+      "start": 21.98,
+      "end": 22.5,
+      "probability": 0.994
+    },
+    {
+      "word": "8",
+      "start": 22.5,
+      "end": 23.1,
+      "probability": 0.969
+    },
+    {
+      "word": "p",
+      "start": 23.1,
+      "end": 23.28,
+      "probability": 0.302
+    },
+    {
+      "word": ".m.",
+      "start": 23.28,
+      "end": 23.44,
+      "probability": 0.999
+    },
+    {
+      "word": "I",
+      "start": 23.68,
+      "end": 23.86,
+      "probability": 0.977
+    },
+    {
+      "word": "actually",
+      "start": 23.86,
+      "end": 24.24,
+      "probability": 0.991
+    },
+    {
+      "word": "left",
+      "start": 24.24,
+      "end": 24.68,
+      "probability": 0.524
+    },
+    {
+      "word": "because",
+      "start": 24.68,
+      "end": 24.98,
+      "probability": 0.982
+    },
+    {
+      "word": "I",
+      "start": 24.98,
+      "end": 25.14,
+      "probability": 0.933
+    },
+    {
+      "word": "didn't",
+      "start": 25.14,
+      "end": 25.42,
+      "probability": 0.998
+    },
+    {
+      "word": "have",
+      "start": 25.42,
+      "end": 25.68,
+      "probability": 0.997
+    },
+    {
+      "word": "any",
+      "start": 25.68,
+      "end": 25.86,
+      "probability": 0.993
+    },
+    {
+      "word": "parties",
+      "start": 25.86,
+      "end": 26.16,
+      "probability": 0.985
+    },
+    {
+      "word": "coming",
+      "start": 26.16,
+      "end": 26.44,
+      "probability": 0.998
+    },
+    {
+      "word": "up.",
+      "start": 26.44,
+      "end": 26.74,
+      "probability": 0.997
+    },
+    {
+      "word": "But",
+      "start": 26.74,
+      "end": 27.28,
+      "probability": 0.756
+    },
+    {
+      "word": "guess",
+      "start": 27.28,
+      "end": 27.48,
+      "probability": 0.971
+    },
+    {
+      "word": "what?",
+      "start": 27.48,
+      "end": 27.8,
+      "probability": 0.992
+    },
+    {
+      "word": "My",
+      "start": 28.2,
+      "end": 28.2,
+      "probability": 0.917
+    },
+    {
+      "word": "friend",
+      "start": 28.2,
+      "end": 28.6,
+      "probability": 0.99
+    },
+    {
+      "word": "invited",
+      "start": 28.6,
+      "end": 29.16,
+      "probability": 0.984
+    },
+    {
+      "word": "me",
+      "start": 29.16,
+      "end": 29.34,
+      "probability": 0.992
+    },
+    {
+      "word": "to",
+      "start": 29.34,
+      "end": 29.44,
+      "probability": 0.991
+    },
+    {
+      "word": "her",
+      "start": 29.44,
+      "end": 29.58,
+      "probability": 0.991
+    },
+    {
+      "word": "birthday",
+      "start": 29.58,
+      "end": 29.82,
+      "probability": 0.108
+    },
+    {
+      "word": "party",
+      "start": 29.82,
+      "end": 30.22,
+      "probability": 0.999
+    },
+    {
+      "word": "on",
+      "start": 30.22,
+      "end": 30.82,
+      "probability": 0.92
+    },
+    {
+      "word": "12th",
+      "start": 30.82,
+      "end": 31.78,
+      "probability": 0.895
+    },
+    {
+      "word": "and",
+      "start": 31.78,
+      "end": 31.94,
+      "probability": 0.258
+    },
+    {
+      "word": "at",
+      "start": 31.94,
+      "end": 32.1,
+      "probability": 0.697
+    },
+    {
+      "word": "7",
+      "start": 32.1,
+      "end": 32.44,
+      "probability": 0.968
+    },
+    {
+      "word": ".42",
+      "start": 32.44,
+      "end": 32.78,
+      "probability": 0.734
+    },
+    {
+      "word": "p",
+      "start": 32.78,
+      "end": 33.16,
+      "probability": 0.394
+    },
+    {
+      "word": ".m.",
+      "start": 33.16,
+      "end": 33.4,
+      "probability": 0.999
+    },
+    {
+      "word": "this",
+      "start": 33.44,
+      "end": 33.66,
+      "probability": 0.197
+    },
+    {
+      "word": "guy",
+      "start": 33.66,
+      "end": 33.92,
+      "probability": 0.996
+    },
+    {
+      "word": "came",
+      "start": 33.92,
+      "end": 34.12,
+      "probability": 0.999
+    },
+    {
+      "word": "up",
+      "start": 34.12,
+      "end": 34.3,
+      "probability": 0.997
+    },
+    {
+      "word": "to",
+      "start": 34.3,
+      "end": 34.44,
+      "probability": 0.999
+    },
+    {
+      "word": "me.",
+      "start": 34.44,
+      "end": 34.58,
+      "probability": 0.998
+    },
+    {
+      "word": "We",
+      "start": 34.66,
+      "end": 34.76,
+      "probability": 0.979
+    },
+    {
+      "word": "started",
+      "start": 34.76,
+      "end": 35.02,
+      "probability": 0.987
+    },
+    {
+      "word": "a",
+      "start": 35.02,
+      "end": 35.2,
+      "probability": 0.849
+    },
+    {
+      "word": "conversation",
+      "start": 35.2,
+      "end": 35.52,
+      "probability": 0.998
+    },
+    {
+      "word": "and",
+      "start": 35.52,
+      "end": 36.1,
+      "probability": 0.907
+    },
+    {
+      "word": "we",
+      "start": 36.1,
+      "end": 36.3,
+      "probability": 0.992
+    },
+    {
+      "word": "instantly",
+      "start": 36.3,
+      "end": 36.9,
+      "probability": 0.998
+    },
+    {
+      "word": "hit",
+      "start": 36.9,
+      "end": 37.22,
+      "probability": 0.777
+    },
+    {
+      "word": "it",
+      "start": 37.22,
+      "end": 37.32,
+      "probability": 0.996
+    },
+    {
+      "word": "off.",
+      "start": 37.32,
+      "end": 37.54,
+      "probability": 0.996
+    },
+    {
+      "word": "We've",
+      "start": 37.64,
+      "end": 38.08,
+      "probability": 0.985
+    },
+    {
+      "word": "been",
+      "start": 38.08,
+      "end": 38.2,
+      "probability": 0.998
+    },
+    {
+      "word": "dating",
+      "start": 38.2,
+      "end": 38.4,
+      "probability": 0.987
+    },
+    {
+      "word": "for",
+      "start": 38.4,
+      "end": 38.64,
+      "probability": 0.999
+    },
+    {
+      "word": "six",
+      "start": 38.64,
+      "end": 38.96,
+      "probability": 0.914
+    },
+    {
+      "word": "months",
+      "start": 38.96,
+      "end": 39.26,
+      "probability": 0.893
+    },
+    {
+      "word": "now",
+      "start": 39.26,
+      "end": 39.6,
+      "probability": 0.995
+    },
+    {
+      "word": "but",
+      "start": 39.6,
+      "end": 39.8,
+      "probability": 0.199
+    },
+    {
+      "word": "I",
+      "start": 39.8,
+      "end": 40.06,
+      "probability": 0.972
+    },
+    {
+      "word": "still",
+      "start": 40.06,
+      "end": 40.34,
+      "probability": 0.995
+    },
+    {
+      "word": "can't",
+      "start": 40.34,
+      "end": 40.68,
+      "probability": 0.968
+    },
+    {
+      "word": "get",
+      "start": 40.68,
+      "end": 40.78,
+      "probability": 0.994
+    },
+    {
+      "word": "over",
+      "start": 40.78,
+      "end": 41.1,
+      "probability": 0.999
+    },
+    {
+      "word": "how",
+      "start": 41.1,
+      "end": 41.5,
+      "probability": 0.992
+    },
+    {
+      "word": "specific",
+      "start": 41.5,
+      "end": 42.08,
+      "probability": 0.999
+    },
+    {
+      "word": "that",
+      "start": 42.08,
+      "end": 42.36,
+      "probability": 0.959
+    },
+    {
+      "word": "prediction",
+      "start": 42.36,
+      "end": 42.74,
+      "probability": 0.997
+    },
+    {
+      "word": "was.",
+      "start": 42.74,
+      "end": 43.14,
+      "probability": 0.995
+    },
+    {
+      "word": "I",
+      "start": 43.5,
+      "end": 43.78,
+      "probability": 0.999
+    },
+    {
+      "word": "found",
+      "start": 43.78,
+      "end": 44.08,
+      "probability": 0.934
+    },
+    {
+      "word": "anytime",
+      "start": 44.08,
+      "end": 44.44,
+      "probability": 0.376
+    },
+    {
+      "word": "extra",
+      "start": 44.44,
+      "end": 44.8,
+      "probability": 0.142
+    },
+    {
+      "word": "randomly",
+      "start": 44.8,
+      "end": 45.16,
+      "probability": 0.993
+    },
+    {
+      "word": "but",
+      "start": 45.16,
+      "end": 45.52,
+      "probability": 0.545
+    },
+    {
+      "word": "I'm",
+      "start": 45.52,
+      "end": 45.64,
+      "probability": 0.98
+    },
+    {
+      "word": "so",
+      "start": 45.64,
+      "end": 45.88,
+      "probability": 0.999
+    },
+    {
+      "word": "happy",
+      "start": 45.88,
+      "end": 46.22,
+      "probability": 0.999
+    },
+    {
+      "word": "I",
+      "start": 46.22,
+      "end": 46.42,
+      "probability": 0.922
+    },
+    {
+      "word": "gave",
+      "start": 46.42,
+      "end": 46.58,
+      "probability": 0.76
+    },
+    {
+      "word": "it",
+      "start": 46.58,
+      "end": 46.72,
+      "probability": 0.989
+    },
+    {
+      "word": "a",
+      "start": 46.72,
+      "end": 46.8,
+      "probability": 1
+    },
+    {
+      "word": "try.",
+      "start": 46.8,
+      "end": 47.06,
+      "probability": 0.999
+    }
+  ],
+  "captions": [],
+  "grouping": {
+    "maxWords": 3,
+    "breakSentence": true,
+    "breakPause": 0.5
+  },
+  "scriptMode": "devanagari",
+  "englishInLatin": true,
+  "captionStyle": {
+    "preset": "bold-yellow",
+    "fontFamily": "Noto Sans Devanagari",
+    "fontSizePercent": 5.5,
+    "textAlign": "center",
+    "position": "bottom",
+    "verticalOffset": 0,
+    "textColor": "#facc15",
+    "highlightColor": "#ffffff",
+    "hasStroke": true,
+    "strokeColor": "#000000",
+    "strokeWidth": 3,
+    "backgroundBox": false,
+    "backgroundColor": "#000000",
+    "backgroundOpacity": 0.7,
+    "backgroundPadding": 12,
+    "borderRadius": 8,
+    "lineSpacing": 1.35,
+    "uppercase": false,
+    "animation": "none",
+    "animationSpeed": "normal",
+    "scriptMode": "devanagari"
+  },
+  "exportHistory": []
+}

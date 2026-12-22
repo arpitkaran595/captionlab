@@ -1,0 +1,35 @@
+========================================================================
+             CaptionLab - Local Windows Setup & Launcher
+========================================================================
+Working Directory: D:\Documents\ALL Tools\CaptionLab
+Logging output to: D:\Documents\ALL Tools\CaptionLab\start_log.txt
+Time: 2026-11-27 09:56:11
+
+[1/8] Checking Node.js and npm...
+      OK: Found Node.js (v24.20.0) and npm (11.19.0) at C:\Users\arpitkaran\AppData\Local\Microsoft\WinGet\Packages\OpenJS.NodeJS.LTS_Microsoft.Winget.Source_8wekyb3d8bbwe\node-v24.20.0-win-x64\node.exe
+
+[2/8] Checking FFmpeg and FFprobe...
+      OK: FFmpeg and FFprobe verified (C:\Users\arpitkaran\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-9.0.2-full_build\bin\ffmpeg.exe)
+
+[3/8] Checking Python virtual environment (venv)...
+      OK: Virtual environment already exists at D:\Documents\ALL Tools\CaptionLab\venv
+
+[4/8] Verifying faster-whisper and CUDA runtime packages...
+      OK: faster-whisper, ctranslate2, and CUDA packages loaded successfully.
+      OK: CUDA acceleration available (1 device detected).
+
+[5/8] Detecting GPU and VRAM hardware configuration...
+      OK: GPU VRAM sufficient (2.4 GB free of 4.0 GB on NVIDIA T400 4GB). Using turbo on GPU (int8_float16).
+
+[6/8] Verifying Whisper model cache (large-v3-turbo)...
+      OK: Whisper model 'large-v3-turbo' is cached and ready for offline use.
+
+[7/8] Preparing web application frontend & backend...
+      OK: Client production build and server modules are ready.
+
+[8/8] Starting CaptionLab web server...
+========================================================================
+CaptionLab is ready!
+Access URL: http://localhost:3000
+Press Ctrl+C in this window anytime to stop the server.
+========================================================================
